@@ -5,7 +5,7 @@
 ### Standard dialogs
 * [**SimpleDialog**](SimpleDialog)
 * [**SimpleCheckDialog**](SimpleCheckDialog)
-* SimpleListDialog
+* [**SimpleListDialog**](SimpleListDialog)
 * SimpleInputDialog
 * SimpleEMailDialog
 
