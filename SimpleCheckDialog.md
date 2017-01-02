@@ -10,10 +10,10 @@ A dialog with a checkbox.
 
 * **Checkbox label**  
 `.label(String title)`, `.label(int resId)`   
-* **Checkbox initial state**
+* **Checkbox initial state**  
 `.check(boolean checked)`
-* **Required flag**
-`checkRequired(boolean required)`
+* **Required flag**  
+`.checkRequired(boolean required)`  
 If set to true, the positive button will be disabled as long as the checkbox is not checked.
 
 ## Receiving results
