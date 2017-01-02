@@ -1,6 +1,6 @@
 # SimpleCheckDialog
 
-<img width="300" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecheckdialog.jpg"/>
+<img width="250" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecheckdialog.jpg"/>
 
 A dialog with a checkbox.
 
