@@ -6,13 +6,13 @@
 * [**SimpleDialog**](SimpleDialog)
 * [**SimpleCheckDialog**](SimpleCheckDialog)
 * [**SimpleListDialog**](SimpleListDialog)
-* SimpleInputDialog
-* SimpleEMailDialog
+* [**SimpleInputDialog**](SimpleInputDialog)
+* [**SimpleEMailDialog**](SimpleEMailDialog)
 
 
 
 ### Extendable dialogs
-* CustomViewDialog
-* CustomListDialog
+* [**CustomViewDialog**](CustomViewDialog)
+* [**CustomListDialog**](CustomListDialog)
 
 ****
