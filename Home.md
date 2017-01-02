@@ -3,7 +3,7 @@
 `SimpleDialog` is the base class for all dialogs in this package.
 
 ### Standard dialogs
-* SimpleDialog
+* [SimpleDialog](SimpleDialog)
 * SimpleCheckDialog
 * SimpleListDialog
 * SimpleInputDialog
