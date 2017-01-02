@@ -24,7 +24,7 @@ SimpleDialog.build()
 Positive button: `.pos(String label)`, `.pos(int resId)`  
 Negative button: `.neg(String label)`, `.neg(int resId)`, `.neg()`  
 Neutral button: `.neut(String label)`, `.neut(int resId)`, `.neut()`  
-Pass `null` to hide a button.
+Pass `null` to hide a button. The positive Button is shown by default unless you hide it.
 * **Icon**  
 `icon(int resId)`
 * **Cancelable**  
