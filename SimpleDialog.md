@@ -4,7 +4,7 @@
 
 1. Call the `build()` method of the dialog
 2. Customize the dialog as needed using the methods described below    
-3. Show the dialog via `show`    
+3. Show the dialog via `show()`    
 
 ## Building dialogs
 
