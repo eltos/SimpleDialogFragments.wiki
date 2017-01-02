@@ -23,9 +23,9 @@ SimpleDialog.build()
 * **Message**   
 `.msg(String message)`, `.msg(int resId)`  
 * **Buttons**   
-Positive button: `.pos(String label)`, `.pos(int resId)`  
-Negative button: `.neg(String label)`, `.neg(int resId)`, `.neg()`  
-Neutral button: `.neut(String label)`, `.neut(int resId)`, `.neut()`  
+`.pos(String label)`, `.pos(int resId)` (positive button)  
+`.neg(String label)`, `.neg(int resId)`, `.neg()` (negative button)    
+`.neut(String label)`, `.neut(int resId)`, `.neut()` (neutral button)   
 Pass `null` to hide a button. The positive Button is shown by default unless you hide it.
 * **Icon**  
 `icon(int resId)`
@@ -37,13 +37,13 @@ Controls weather the dialog may be suppressed by touching outside of it.
 Set custom themes on a per-dialog-basis. You can also specify a global theme with the `alertDialogTheme`-Attribute in you main App-Theme.
 * **Extras**  
 ` extra(Bundle extras)`  
-Supply additional data that are added to the results (see [Receiving results](#receiving-results))
+Supply additional extras that are added to the results (see [Receiving results](#receiving-results))
 
 
 ## Showing dialogs
 
 Use these methods to display the dialog in your activity or fragment.
-Supply an optional tag if you want to match results to your dialog (see [Receiving results](#receiving-results))
+Supply an optional tag if you want to match results from your dialog (see [Receiving results](#receiving-results))
 
 ```java
 show(Fragment fragment);
@@ -79,4 +79,6 @@ Let your activity or fragment implement the `OnDialogResultListener` to receive 
 
 ```
 
-The `extras` Bundle will contain all extras supplied when building the dialog. For other dialog types also values such as a text that was entered will be included. See the documentation of these dialogs for details.
+The `extras` Bundle will contain all extras supplied when building the dialog.
+Additional extras bill be added depending on the dialog type (e.g. the entered text for an input-dialog).
+See type-specific documentation for details.
