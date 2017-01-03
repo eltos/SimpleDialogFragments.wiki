@@ -2,8 +2,10 @@
 
 <img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecheckdialog.png"/>
 
-A dialog with a checkbox.
+*extends [CustomViewDialog](CustomViewDialog)*
 
+
+A dialog with a checkbox.
 
 
 ### Available customizations
