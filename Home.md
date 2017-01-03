@@ -1,20 +1,20 @@
 # SimpleDialogFragments Wiki
 
-`SimpleDialog` is the base class for all dialogs in this package.
+Check the pages linked below to learn how to build dialogs.
 
-[**Getting started**](SimpleDialog)
+### Base dialog
+* [**SimpleDialog**](SimpleDialog)
 
 ### Standard dialogs
-* [**SimpleDialog**](SimpleDialog)
 * [SimpleCheckDialog](SimpleCheckDialog)
-* [SimpleListDialog](SimpleListDialog)
-* [SimpleInputDialog](SimpleInputDialog)
-* [SimpleEMailDialog](SimpleEMailDialog)
+* SimpleListDialog
+* SimpleInputDialog
+* SimpleEMailDialog
 
 
 
 ### Extendable dialogs
-* [CustomViewDialog](CustomViewDialog)
-* [CustomListDialog](CustomListDialog)
+* CustomViewDialog
+* CustomListDialog
 
 ****
