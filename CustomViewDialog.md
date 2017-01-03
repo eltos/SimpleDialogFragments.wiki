@@ -1,0 +1,3 @@
+# CustomViewDialog
+
+*extends [SimpleDialog](SimpleDialog)*
