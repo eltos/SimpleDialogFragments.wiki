@@ -34,7 +34,7 @@ Pass `null` to hide a button. The positive Button is shown by default unless you
 Controls weather the dialog may be suppressed by touching outside of it.
 * **Theme**  
 `theme(int resId)`  
-Set custom themes on a per-dialog-basis. You can also specify a global theme with the `alertDialogTheme`-Attribute in you main App-Theme.
+Set custom themes on a per-dialog-basis. You can also specify a global theme with the `alertDialogTheme`-Attribute in your main App-Theme.
 * **Extras**  
 ` extra(Bundle extras)`  
 Supply additional extras that are added to the results (see [Receiving results](#receiving-results))
@@ -80,5 +80,7 @@ Let your activity or fragment implement the `OnDialogResultListener` to receive 
 ```
 
 The `extras` Bundle will contain all extras supplied when building the dialog.
-Additional extras bill be added depending on the dialog type (e.g. the entered text for an input-dialog).
+Additional extras will be added depending on the dialog type (e.g. the entered text for an input-dialog).
 See type-specific documentation for details.
+
+Return `true` from this method if the result was handled, `false` otherwise.
