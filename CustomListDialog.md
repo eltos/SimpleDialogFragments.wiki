@@ -6,6 +6,7 @@ Extend this class to create a dialog with a custom ListView.
 
 ### Available customizations
 
+
 * **Choice mode**  
 `.choiceMode(int mode)`  
 Sets the mode to one of `NO_CHOICE`, `SINGLE_CHOICE`, `SINGLE_CHOICE_DIRECT` or `MULTI_CHOICE`.
@@ -19,14 +20,14 @@ Defines the initially checked item position in `SINGLE_CHOICE`- and `MULTI_CHOIC
 `.choiceMax(int count)`  
 Defines minimum required and maximum allowed number of checked items in `MULTI_CHOICE`-mode  
 * **Grid layout**  
-`grid()`  
+`.grid()`  
 Enables the grid-layout  
-`gridNumColumn(int numColumns)`  
+`.gridNumColumn(int numColumns)`  
 Defines the number of columns in the grid  
-`gridColumnWidth(@DimenRes int columnWidthDimenResId)`  
+`.gridColumnWidth(@DimenRes int columnWidthDimenResId)`  
 Defines the with of the columns in the grid  
 * **Show / hide divider**  
-`divider(boolean show)`  
+`.divider(boolean show)`  
 Show or hide divider
 
 ### Custom Adapter
