@@ -15,6 +15,6 @@ Check the pages linked below to learn how to build dialogs.
 
 ### Extendable dialogs
 * [CustomViewDialog](CustomViewDialog)
-* CustomListDialog
+* [CustomListDialog](CustomListDialog)
 
 ****
