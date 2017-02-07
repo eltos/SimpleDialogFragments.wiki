@@ -24,7 +24,7 @@
 <tr><th>
 <img src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simpledatedialog.png"/>
 </th><th>
-
+<img src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecolorwheeldialog.png"/>
 </th></tr>
 
 </table>
