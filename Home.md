@@ -10,6 +10,10 @@ Check the pages linked below to learn how to build dialogs.
 * SimpleListDialog
 * SimpleInputDialog
 * SimpleEMailDialog
+* SimpleDateDialog
+* SimpleTimeDialog
+* SimpleColorDialog
+* SimpleColorWheelDialog
 
 
 
