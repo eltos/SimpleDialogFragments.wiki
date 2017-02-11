@@ -19,6 +19,9 @@ Defines the initially checked item position in `SINGLE_CHOICE`- and `MULTI_CHOIC
 `.choiceMin(int count)`  
 `.choiceMax(int count)`  
 Defines minimum required and maximum allowed number of checked items in `MULTI_CHOICE`-mode  
+* **Filter**  
+`.filterable(boolean enabled)`
+When enabled, the user can filter the list by searching for a keyword.
 * **Grid layout**  
 `.grid()`  
 Enables the grid-layout  
