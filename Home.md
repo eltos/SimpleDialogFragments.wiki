@@ -1,5 +1,7 @@
 # SimpleDialogFragments Wiki
 
+**[Version history and JavaDoc API](https://eltos.github.io/SimpleDialogFragments)**
+
 Check the pages linked below to learn how to build dialogs.
 
 ### Base dialog
