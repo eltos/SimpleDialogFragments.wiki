@@ -58,24 +58,24 @@ Let your activity or fragment implement the `OnDialogResultListener` to receive 
 
 ```java
 
-    @Override
-    public boolean onResult(@NonNull String dialogTag, int which, @NonNull Bundle extras) {
+@Override
+public boolean onResult(@NonNull String dialogTag, int which, @NonNull Bundle extras) {
 
-        if (MY_DIALOG_TAG.equals(dialogTag)){
-            switch(which){
-                case BUTTON_POSITIVE:
-                    // ...
-                    break;
-                case BUTTON_NEGATIVE:
-                    // ...
-                    break;
+    if (MY_DIALOG_TAG.equals(dialogTag)){
+        switch(which){
+            case BUTTON_POSITIVE:
                 // ...
-            }
-            return true;
+                break;
+            case BUTTON_NEGATIVE:
+                // ...
+                break;
+            // ...
         }
-
-        return false;
+        return true;
     }
+
+    return false;
+}
 
 ```
 
