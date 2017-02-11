@@ -1,6 +1,6 @@
 # SimpleDialogFragments Wiki
 
-**[Version history and JavaDoc API](https://eltos.github.io/SimpleDialogFragments)**
+**[JavaDoc API](https://eltos.github.io/SimpleDialogFragments/latest_javadoc)**
 
 Check the pages linked below to learn how to build dialogs.
 
@@ -9,7 +9,7 @@ Check the pages linked below to learn how to build dialogs.
 
 ### Standard dialogs
 * [SimpleCheckDialog](SimpleCheckDialog)
-* SimpleListDialog
+* [SimpleListDialog](SimpleListDialog)
 * SimpleInputDialog
 * SimpleEMailDialog
 * SimpleDateDialog
