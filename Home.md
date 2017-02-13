@@ -15,8 +15,8 @@ Check the pages linked below to learn how to build dialogs.
 * SimpleDateDialog
 * SimpleTimeDialog
 * SimpleColorDialog
-* SimpleColorWheelDialog
-* SimpleImageDialog
+* [SimpleColorWheelDialog](SimpleColorWheelDialog)
+* [SimpleImageDialog](SimpleImageDialog)
 
 
 
