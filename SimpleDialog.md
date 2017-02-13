@@ -22,6 +22,8 @@ SimpleDialog.build()
 `.title(String title)`, `.title(int resId)`  
 * **Message**   
 `.msg(String message)`, `.msg(int resId)`  
+You can also pass styled strings containing html tags using one of:  
+`.msgHtml(String message)`, `.msgHtml(int resId)`
 * **Buttons**   
 `.pos(String label)`, `.pos(int resId)` (positive button)  
 `.neg(String label)`, `.neg(int resId)`, `.neg()` (negative button)    
