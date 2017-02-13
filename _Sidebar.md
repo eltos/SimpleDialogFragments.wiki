@@ -16,4 +16,5 @@
  [SimpleListDialog](SimpleListDialog)  
 
 
+### **[API](https://eltos.github.io/SimpleDialogFragments/latest_javadoc)**
 ### **[Showcase](Showcase)**
