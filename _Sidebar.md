@@ -2,18 +2,18 @@
 
 #### **[SimpleDialog](SimpleDialog)**  
 
-#### [CustomViewDialog](CustomViewDialog)  
-#### [CustomListDialog](CustomListDialog)  
+ [CustomViewDialog](CustomViewDialog)  
+ [CustomListDialog](CustomListDialog)  
 
-#### [SimpleCheckDialog](SimpleCheckDialog)  
-#### [SimpleImageDialog](SimpleImageDialog)  
-#### SimpleInputDialog  
-#### SimpleEMailDialog  
-#### SimpleDateDialog  
-#### SimpleTimeDialog  
-#### SimpleColorDialog  
-#### [SimpleColorWheelDialog](SimpleColorWheelDialog)  
-#### [SimpleListDialog](SimpleListDialog)  
+ [SimpleCheckDialog](SimpleCheckDialog)  
+ [SimpleImageDialog](SimpleImageDialog)  
+ SimpleInputDialog  
+ SimpleEMailDialog  
+ SimpleDateDialog  
+ SimpleTimeDialog  
+ SimpleColorDialog  
+ [SimpleColorWheelDialog](SimpleColorWheelDialog)  
+ [SimpleListDialog](SimpleListDialog)  
 
 
 ### **[Showcase](Showcase)**
