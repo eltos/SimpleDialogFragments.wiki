@@ -8,6 +8,17 @@
 
 A ListDialog that displays text items.
 
+## Building dialogs
+
+### Example
+```java
+CustomListDialog.build()
+                .title(R.string.select_one)
+                .items(context, new int[]{R.string.choiceA, R.string.choiceB, R.string.choiceC})
+                .choiceMode(SINGLE_CHOICE)
+                .show(Activity.this);
+```
+
 ### Additional customizations
 
 
