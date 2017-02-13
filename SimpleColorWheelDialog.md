@@ -4,6 +4,8 @@
 
 *extends [CustomViewDialog](CustomViewDialog)*
 
+A dialog with a stylish and intuitive HSV color picker
+
 ## Building dialogs
 
 ### Example
