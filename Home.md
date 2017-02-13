@@ -2,26 +2,14 @@
 
 **[JavaDoc API](https://eltos.github.io/SimpleDialogFragments/latest_javadoc)**
 
-Check the pages linked below to learn how to build dialogs.
-
-### Base dialog
-* [**SimpleDialog**](SimpleDialog)
-
-### Standard dialogs
-* [SimpleCheckDialog](SimpleCheckDialog)
-* [SimpleListDialog](SimpleListDialog)
-* SimpleInputDialog
-* SimpleEMailDialog
-* SimpleDateDialog
-* SimpleTimeDialog
-* SimpleColorDialog
-* [SimpleColorWheelDialog](SimpleColorWheelDialog)
-* [SimpleImageDialog](SimpleImageDialog)
+Check the pages linked in the right panel to learn how to build dialogs.
 
 
+### About
 
-### Extendable dialogs
-* [CustomViewDialog](CustomViewDialog)
-* [CustomListDialog](CustomListDialog)
+A collection of easy to use and extendable DialogFragment's. Futures easy result handling and persistance on rotation with a minimum of code.
+
+Offers common dialogs like alert dialogs, input dialogs with suggestions and validations, filterable single- and multi-choice dialogs, color pickers, date and time pickers and more.
+
 
 ****
