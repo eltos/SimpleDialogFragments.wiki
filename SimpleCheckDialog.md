@@ -8,6 +8,22 @@
 A dialog with a checkbox.
 
 
+## Building dialogs
+
+### Example
+```java
+SimpleCheckDialog.build()
+            .title(R.string.terms_and_conditions)
+            .msgHtml(R.string.terms_text_html)
+            .label(R.string.read_and_accepted)
+            .checkRequired(true)
+            .pos(R.string.accept)
+            .neut()
+            .cancelable(false)
+            .show(Activity.this);
+```
+
+
 ### Available customizations
 
 * **Checkbox label**  
