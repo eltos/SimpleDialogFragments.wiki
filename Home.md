@@ -2,7 +2,8 @@
 
 **[JavaDoc API](https://eltos.github.io/SimpleDialogFragments/latest_javadoc)**
 
-Check the pages linked in the right panel to learn how to build dialogs.
+Check the pages linked in the right panel to learn how to build dialogs.  
+If you are new, start [here](SimpleDialog).
 
 
 ### About
