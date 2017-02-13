@@ -1,0 +1,24 @@
+# SimpleColorWheelDialog
+
+<img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecolorwheeldialog.png"/>
+
+*extends [CustomViewDialog](CustomViewDialog)*
+
+## Building dialogs
+
+### Example
+```java
+SimpleColorWheelDialog.build()
+                      .color(0xFFCF4747)
+                      .alpha(true)
+                      .show(Activity.this);
+```
+
+### Available customizations
+
+* **Initial color**  
+`.color(int color)`  
+When defined, an adittional color pad showing the *old* color will become visible.
+* **Transparency**   
+`alpha(boolean enabled)`  
+Weather or not to allow for transparent colors. When enabled, a slider for the alpha value will be displayed.  
