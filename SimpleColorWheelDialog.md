@@ -13,7 +13,7 @@ A dialog with a stylish and intuitive HSV color picker
 SimpleColorWheelDialog.build()
                       .color(0xFFCF4747)
                       .alpha(true)
-                      .show(Activity.this);
+                      .show(Activity.this, COLOR_PICKER);
 ```
 
 ### Available customizations
