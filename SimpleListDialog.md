@@ -16,7 +16,7 @@ CustomListDialog.build()
                 .title(R.string.select_one)
                 .items(context, new int[]{R.string.choiceA, R.string.choiceB, R.string.choiceC})
                 .choiceMode(SINGLE_CHOICE)
-                .show(Activity.this);
+                .show(Activity.this, DIALOG_1);
 ```
 
 ### Additional customizations
