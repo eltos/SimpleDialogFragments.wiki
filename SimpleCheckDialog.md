@@ -20,7 +20,7 @@ SimpleCheckDialog.build()
             .pos(R.string.accept)
             .neut()
             .cancelable(false)
-            .show(Activity.this);
+            .show(Activity.this, TERMS_DIALOG);
 ```
 
 
