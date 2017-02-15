@@ -44,8 +44,9 @@ Supply additional extras that are added to the results (see [Receiving results](
 
 ## Showing dialogs
 
-Use these methods to display the dialog in your activity or fragment.
-Supply an optional tag if you want to match results from your dialog (see [Receiving results](#receiving-results))
+Use these methods to display the dialog in your activity or fragment.  
+The tag is required, if you want to get results from your dialog (see [Receiving results](#receiving-results)).
+The methods without a tag are only meant for simple informative dialogs. 
 
 ```java
 show(Fragment fragment);
@@ -56,7 +57,8 @@ show(AppCompatActivity activity, String tag);
 
 ## Receiving results
 
-Let your activity or fragment implement the `OnDialogResultListener` to receive results:
+Let your activity or fragment implement the `OnDialogResultListener` to receive results.  
+Please note that the result listener **will only get called, if a tag was supplied** to the `show` method.
 
 ```java
 
