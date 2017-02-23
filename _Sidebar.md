@@ -8,13 +8,13 @@
  [SimpleCheckDialog](SimpleCheckDialog)  
  [SimpleImageDialog](SimpleImageDialog)  
  [SimpleFormDialog](SimpleFormDialog)
+ [SimpleColorDialog](SimpleColorDialogs)  
+ [SimpleColorWheelDialog](SimpleColorWheelDialog)  
+ [SimpleListDialog](SimpleListDialog)  
  SimpleInputDialog  
  SimpleEMailDialog  
  SimpleDateDialog  
  SimpleTimeDialog  
- [SimpleColorDialog](SimpleColorDialogs)  
- [SimpleColorWheelDialog](SimpleColorWheelDialog)  
- [SimpleListDialog](SimpleListDialog)  
 
 
 ### **[API](https://eltos.github.io/SimpleDialogFragments/latest_javadoc)**
