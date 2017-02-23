@@ -1,4 +1,11 @@
-#[Screenshots](https://github.com/eltos/SimpleDialogFragments/tree/master/wiki)
+#Demo Video
+
+<video width="216" height="384" alight="right" controls>
+  <source src="https://raw.githubusercontent.com/eltos/SimpleDialogFragments/master/wiki/live_demo.mp4" type="video/mp4">
+  [View](https://raw.githubusercontent.com/eltos/SimpleDialogFragments/master/wiki/live_demo.mp4)
+</video> 
+
+#Screenshots
 
 <table>
 <tr><th>
