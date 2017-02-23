@@ -7,6 +7,7 @@
 
  [SimpleCheckDialog](SimpleCheckDialog)  
  [SimpleImageDialog](SimpleImageDialog)  
+ [SimpleFormDialog](SimpleFormDialog)
  SimpleInputDialog  
  SimpleEMailDialog  
  SimpleDateDialog  
