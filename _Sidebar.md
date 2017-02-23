@@ -12,7 +12,7 @@
  SimpleEMailDialog  
  SimpleDateDialog  
  SimpleTimeDialog  
- SimpleColorDialog  
+ [SimpleColorDialog](SimpleColorDialogs)  
  [SimpleColorWheelDialog](SimpleColorWheelDialog)  
  [SimpleListDialog](SimpleListDialog)  
 
