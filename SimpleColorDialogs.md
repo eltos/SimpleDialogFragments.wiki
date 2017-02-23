@@ -1,0 +1,41 @@
+# SimpleColorDialogs
+
+*extends [CustomListDialog](CustomListDialog)*
+
+<img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecolordialog.png"/>
+
+A Dialog that can be used to chose a color from a pallet. Also allows for custom colors using the ColorWheelDialog
+  
+
+### Example
+```java
+SimpleColorDialog.build()
+                 .title(R.string.pick_a_color)
+                 .colorPreset(color)
+                 .allowCustom(true)
+                 .show(this, COLOR_DIALOG);
+```
+
+
+### Available customizations
+
+* **Color pallet**  
+`.colors(Context context, @ArrayRes int colorArrayRes)`  
+`.colors(@ColorInt int[] colors)`  
+*Default pallets:*  
+ - `MATERIAL_COLOR_PALLET` (Default if unspecified)
+ - `MATERIAL_COLOR_PALLET_LIGHT`
+ - `MATERIAL_COLOR_PALLET_DARK`
+ - `BEIGE_COLOR_PALLET`
+* **Initial selected color**  
+`.colorPreset(@ColorInt int color)`
+* **Allow custom**  
+`.allowCustom(boolean allow)`  
+
+
+## Receiving results
+
+The Bundle returned from this dialog will contain the following extras
+```java
+@ColorInt int COLOR    // The color chosen
+```
