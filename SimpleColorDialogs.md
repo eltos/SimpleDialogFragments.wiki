@@ -22,7 +22,7 @@ SimpleColorDialog.build()
 * **Color pallet**  
 `.colors(Context context, @ArrayRes int colorArrayRes)`  
 `.colors(@ColorInt int[] colors)`  
-*Default pallets:*  
+*Predefined pallets:*  
  - `MATERIAL_COLOR_PALLET` (Default if unspecified)
  - `MATERIAL_COLOR_PALLET_LIGHT`
  - `MATERIAL_COLOR_PALLET_DARK`
