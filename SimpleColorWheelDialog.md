@@ -20,7 +20,7 @@ SimpleColorWheelDialog.build()
 
 * **Initial color**  
 `.color(int color)`  
-When defined, an adittional color pad showing the *old* color will become visible.
+When defined, an second color pad showing the *old* color will be shown and the wheel will be initialised to this color.
 * **Transparency**   
 `alpha(boolean enabled)`  
 Weather or not to allow for transparent colors. When enabled, a slider for the alpha value will be displayed.  
