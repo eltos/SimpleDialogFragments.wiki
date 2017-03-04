@@ -1,4 +1,4 @@
-# SimpleFormDialog
+# Form dialog
 
 *extends [CustomViewDialog](CustomViewDialog)*
 
