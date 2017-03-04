@@ -10,7 +10,8 @@ Extend this class to create a dialog with a custom view.
 protected abstract View onCreateContentView(Bundle savedInstanceState)
 ```
 
-Inflate, setup and return your custom view here.
+Inflate, setup and return your custom view here.  
+For inflating, use one of the provided `inflate(...)` functions to make sure custom theme attributes are applied correctly. 
 
 
 ### Providing results
@@ -22,22 +23,24 @@ protected Bundle onResult(int which)
 Overwrite this method to return a Bundle that will be merged into the results returned by `OnDialogResultListener.onResult`.
 
 ### Various
-
-Overwrite this method to take action once the dialog is shown such as settings the initial state of the positive button or an input focus:
 ```java
 protected void onDialogShown()
 ```
+Overwrite this method to take action once the dialog is shown such as settings the initial state of the positive button (see below) or an input focus.
 
-Overwrite and return false from this function if you don't want the dialog to be closed yet, for example due to an invalid user input:
 ```java
 protected boolean acceptsPositiveButtonPress()
 ```
+Overwrite and return false from this function if you don't want the dialog to be closed yet, for example due to an invalid user input.
 
-
-Other methods:
 ```java
 protected void pressPositiveButton()
+```
+Simulates a positive button press e.g. due to an IME action.
+
+```java
 protected void setPositiveButtonEnabled(boolean enabled)
 ```
+Updates the positive button state.
 
     
