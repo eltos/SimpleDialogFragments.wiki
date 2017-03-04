@@ -1,4 +1,4 @@
-# CustomListDialog
+# Dialogs with custom lists
 
 *extends [CustomViewDialog](CustomViewDialog)*
 
