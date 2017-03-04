@@ -1,4 +1,4 @@
-# SimpleColorWheelDialog
+# Color wheel
 
 <img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecolorwheeldialog.png"/>
 
