@@ -1,4 +1,4 @@
-# CustomViewDialog
+# Dialogs with custom views
 
 *extends [SimpleDialog](SimpleDialog)*
 
