@@ -1,4 +1,4 @@
-# CustomListDialog
+# SimpleListDialog
 
 *extends [CustomListDialog](CustomListDialog)*
 
@@ -19,11 +19,14 @@ CustomListDialog.build()
                 .show(Activity.this, DIALOG_1);
 ```
 
-### Additional customizations
+### Customizations
+
+All of [CustomListDialog](CustomListDialog#available-customizations) plus:
 
 
 * **Labels**  
 `.items(String[] labels)`  
+`.items(Context context, @ArrayRes int labelArrayResourceIds)`
 `.items(Context context, int[] labelsResourceIds)`  
 `.items(String[] labels, long[] ids)`  
 Populate the list with the labels provided (either Strings or android resource ids). Optionally, an array of ids can be used to identify which labels were selected in `onResult`.  
@@ -34,4 +37,10 @@ Use a custom set of objects extending SimpleListItem and overwrite it's `getStri
 
 ## Receiving results
 
-*See [CustomListDialog](CustomListDialog)*
+Additionally to the results of the [CustomListDialog](CustomListDialog#receiving-results), these are returned:
+
+```java
+ArrayList<String> SELECTED_LABELS       // Selected Labels (except in `NO_CHOICE`-mode)
+           String SELECTED_SINGLE_LABEL // Selected Label (only for `SINGLE_CHOICE`- and `SINGLE_CHOICE_DIRECT`-mode)
+```
+
