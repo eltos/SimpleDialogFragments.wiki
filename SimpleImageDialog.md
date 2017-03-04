@@ -32,6 +32,6 @@ Sets the scale type to one of:
  * `Scale.SCROLL_VERTICAL`:   scales the image up, allowing vertical scrolling
 
 ### Theme
-Note that you have to use a **special theme** for styling this dialog.  
+Note that you have to use a **special theme** as parent when styling this dialog.  
 You can specify the theme using the `imageDialogTheme` attribute (rather than `alertDialogTheme`) or the `theme(int resId)` method.  
 Make sure that your theme's parent is the **`ImageDialogTheme`**, otherwise the dialog will not shrink to the image and there will be white stripes on either side of the image.
