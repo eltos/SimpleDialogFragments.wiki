@@ -1,4 +1,4 @@
-# SimpleColorDialogs
+# Color picker
 
 *extends [CustomListDialog](CustomListDialog)*
 
