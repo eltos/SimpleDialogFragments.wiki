@@ -1,4 +1,4 @@
-# SimpleImageDialog
+# Image dialog
 
 *extends [CustomViewDialog](CustomViewDialog)*
 
