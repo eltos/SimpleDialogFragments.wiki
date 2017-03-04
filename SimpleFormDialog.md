@@ -46,10 +46,10 @@ FormElements can be added using the `.fields(FormElement...)` method as shown ab
 Each FormElement gets assigned a custom key-string when created. You can receive the entered value in `onResult` using this key (see below).  
 You can also mark every form element as required, so that the user cannot continue, until text was entered, the checkbox checked or a value from the spinner chosen.
   
-The following predefined FormElements exists, but new ones can easily be created by extending the `FormElement` and `FormElementViewHolder` classes:
+The following predefined FormElements exists, but new ones can be created easily by extending the `FormElement` and `FormElementViewHolder` classes:
 
 * **Input fields** `Input`  
-  *Options*: Hint, initial text, min/max length, suggestions, password visibility toggle button, regular expression based pattern validation  
+  *Options*: InputType, hint, initial text, min/max length, suggestions, password visibility toggle button, regular expression based pattern validation  
   *Required flag*: requires this field to contain non white-space text
 * **Checkboxes** `Check`  
   *Options*: Label, initial state  
@@ -63,7 +63,7 @@ The following predefined FormElements exists, but new ones can easily be created
 
 ## Receiving results
 
-In [`onResults`](SimpleDialog#receiving-results) get the entered values from the Bundle like this:
+In [`onResults`](SimpleDialog#receiving-results) get the entered values from the Bundle using the keys set when the dialog was created like this:
 
 ```java
 String text = extras.getString(INPUT_KEY);
