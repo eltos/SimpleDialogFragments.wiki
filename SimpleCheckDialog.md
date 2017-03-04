@@ -1,4 +1,4 @@
-# SimpleCheckDialog
+# CheckBox dialog
 
 <img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecheckdialog.png"/>
 
