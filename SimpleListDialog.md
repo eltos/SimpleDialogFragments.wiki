@@ -1,4 +1,4 @@
-# SimpleListDialog
+# List single- and multi-choice dialog
 
 *extends [CustomListDialog](CustomListDialog)*
 
