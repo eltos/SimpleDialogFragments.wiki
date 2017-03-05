@@ -49,7 +49,7 @@ You can also mark every form element as required, so that the user cannot contin
 The following predefined FormElements exists, but new ones can be created easily by extending the `FormElement` and `FormElementViewHolder` classes:
 
 * **Input fields** `Input`  
-  *Options*: InputType, hint, initial text, min/max length, suggestions, password visibility toggle button, regular expression based pattern validation  
+  *Options*: InputType, hint, initial text, min/max length, suggestions, password visibility toggle button, input validation (see below)  
   *Required flag*: requires this field to contain non white-space text
 * **Checkboxes** `Check`  
   *Options*: Label, initial state  
@@ -58,6 +58,26 @@ The following predefined FormElements exists, but new ones can be created easily
   *Options*: Items, label, place-holder text if nothing is selected, initially selected item  
   *Required flag*: requires a value to be chosen. This will remove the place-holder text from the list of choice
 
+### Input validations
+
+There are several possibilities to validate user input and display error messages for an `Input` form element:
+
+* **Prevent empty input**  
+  An Input field flagged as required must contain non-whitespace caracters (`.required(true)`) 
+* **Specify min/max input length**  
+  Upper and/or lower limits can be set using the `.min(int minLength)` and `.max(int maxLength)` methods
+* **Ensure that a given suggestion is entered**  
+  Calling `.forceSuggestion()` on an input field will require the user to enter one of the provided suggestions in order to continue
+* **Pattern validation**  
+  Specify a regular expression pattern using the `.validatePattern(String patter, String errorMsg)` method. The following predefined patterns are available:  
+  `.validatePatternEmail()` – Email address pattern  
+  `.validatePatternStrongPassword()` – Must have 8 chars and include numbers, upper- and lowercase letters and a special character  
+  `.validatePatternLetters()` – Only allows for the 26 letters A-Z (either lower- or uppercase)  
+  `.validatePatternAlphanumeric()` – Like the above, but also allows for numbers
+* **Custom validation**  
+  If neither of the above suits your needs, you can make use of the [`SimpleFormDialog.InputValidator`](https://eltos.github.io/SimpleDialogFragments/v2.0/javadoc/index.html?eltos/simpledialogfragment/form/SimpleFormDialog.InputValidator.html).  
+  Let the fragment or activity were you show your dialog implement this Interface and overwrite the callback method `.validate` that will be called for validation (other validations will still be performed). If the input is valid you should return `null` from this callback. Otherwise, the returned string will be displayed as an error message.
+  
 
 
 
