@@ -69,7 +69,7 @@ There are several possibilities to validate user input and display error message
 * **Ensure that a given suggestion is entered**  
   Calling `.forceSuggestion()` on an input field will require the user to enter one of the provided suggestions in order to continue
 * **Pattern validation**  
-  Specify a regular expression pattern using the `.validatePattern(String patter, String errorMsg)` method. The following predefined patterns are available:  
+  Specify a regular expression pattern using the `.validatePattern(String pattern, String errorMsg)` method. The following predefined patterns are available:  
   `.validatePatternEmail()` – Email address pattern  
   `.validatePatternStrongPassword()` – Must have 8 chars and include numbers, upper- and lowercase letters and a special character  
   `.validatePatternLetters()` – Only allows for the 26 letters A-Z (either lower- or uppercase)  
