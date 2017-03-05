@@ -58,7 +58,7 @@ The following predefined FormElements exists, but new ones can be created easily
   *Options*: Items, label, place-holder text if nothing is selected, initially selected item  
   *Required flag*: requires a value to be chosen. This will remove the place-holder text from the list of choice
 
-### Input validations
+### Input validation
 
 There are several possibilities to validate user input and display error messages for an `Input` form element:
 
