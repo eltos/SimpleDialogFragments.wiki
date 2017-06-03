@@ -1,11 +1,11 @@
-#Demo Video
+# Demo Video
 
 <video width="216" height="384" alight="right" controls>
   <source src="https://raw.githubusercontent.com/eltos/SimpleDialogFragments/master/wiki/live_demo.mp4" type="video/mp4">
-  [View](https://raw.githubusercontent.com/eltos/SimpleDialogFragments/master/wiki/live_demo.mp4)
+<a href="https://raw.githubusercontent.com/eltos/SimpleDialogFragments/master/wiki/live_demo.mp4">View</a>
 </video> 
 
-#Screenshots
+# Screenshots
 
 <table>
 <tr><th>
