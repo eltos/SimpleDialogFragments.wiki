@@ -51,8 +51,8 @@ The methods without a tag are only meant for simple informative dialogs.
 ```java
 show(Fragment fragment);
 show(Fragment fragment, String tag);
-show(AppCompatActivity activity);
-show(AppCompatActivity activity, String tag);
+show(FragmentActivity activity);
+show(FragmentActivity activity, String tag);
 ```
 
 ## Receiving results
