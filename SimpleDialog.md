@@ -36,7 +36,7 @@ Pass `null` to hide a button. The positive Button is shown by default unless you
 Controls weather the dialog may be suppressed by touching outside of it.
 * **Theme**  
 `theme(int resId)`  
-Set custom themes on a per-dialog-basis. You can also specify a global theme with the `alertDialogTheme`-Attribute in your main App-Theme.
+Set custom themes on a per-dialog-basis. You can also specify a global theme with the `alertDialogTheme`-Attribute in your main App-Theme (see [styles.xml](https://github.com/eltos/SimpleDialogFragments/blob/master/testApp/src/main/res/values/styles.xml) in the example application).
 * **Extras**  
 ` extra(Bundle extras)`  
 Supply additional extras that are added to the results (see [Receiving results](#receiving-results))
