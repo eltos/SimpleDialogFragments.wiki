@@ -4,6 +4,14 @@
 
 Extend this class to create a dialog with a custom view.
 
+### Create builder
+If you want to use the builder, make sure to overwrite the `.build()` function (otherwise you will be building `SimpleDialog`s):
+```java
+public static MyDialog build() {
+    return new MyDialog();
+}
+```
+
 ### Inflate view
 
 ```java
