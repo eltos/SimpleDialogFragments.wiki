@@ -22,7 +22,7 @@ SimpleImageDialog.build()
 
 * **Image**  
 `.image(int resourceId)`  
-`.image(Bitmap image)`  
+`.image(Class<? extends Creator> builderClass)`   
 `.image(Uri imageUri)`    
 * **Scale / Scroll**  
 `scaleType(Scale scale)`  
@@ -30,6 +30,9 @@ Sets the scale type to one of:
  * `Scale.FIT`:               scales the image down ensuring the image is fully visible
  * `Scale.SCROLL_HORIZONTAL`: scales the image up, allowing horizontal scrolling ("panorama")
  * `Scale.SCROLL_VERTICAL`:   scales the image up, allowing vertical scrolling
+
+### Image creators
+To avoid `android.os.TransactionTooLargeException` for large bitmaps passing a Bitmap directly is deprecated. Instead, pass a class that implements one of `BitmapCreator`, `DrawableCreator` or `IconCreator`.
 
 ### Theme
 Note that you have to use a **special theme** as parent when styling this dialog.  
