@@ -52,3 +52,10 @@ protected void setPositiveButtonEnabled(boolean enabled)
 Updates the positive button state.
 
     
+### Examples
+For exemplary use have a look at the following dialogs (which extend `CustomViewDialog`):
+- [SimpleCheckDialog](SimpleCheckDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/master/simpledialogfragment/src/main/java/eltos/simpledialogfragment/SimpleCheckDialog.java))
+- [SimpleImageDialog](SimpleImageDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/master/simpledialogfragment/src/main/java/eltos/simpledialogfragment/SimpleImageDialog.java))
+- [SimpleColorWheelDialog](SimpleColorWheelDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/master/simpledialogfragment/src/main/java/eltos/simpledialogfragment/color/SimpleColorWheelDialog.java))
+- [SimpleFormDialog](SimpleFormDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/master/simpledialogfragment/src/main/java/eltos/simpledialogfragment/form/SimpleFormDialog.java))
+- ...
