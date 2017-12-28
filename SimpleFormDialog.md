@@ -15,6 +15,8 @@ One can either use one of the following predefined dialogs or use an arbitrary c
 * Password input
 * Number input
 
+It is also simple to use custom layout containers like [`FlexboxLayout`](https://github.com/google/flexbox-layout) by extending this dialog (see [#17](https://github.com/eltos/SimpleDialogFragments/pull/17#issuecomment-354290856)).
+
 ## Building dialogs
 
 ### Examples
