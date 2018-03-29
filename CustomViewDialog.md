@@ -4,7 +4,12 @@
 
 Extend this class to create a dialog with a custom view.
 
-### Create builder
+### Requirements
+It is strongly recommended to create a TAG field which will be used as a default tag for receiving results:
+```java
+public static final String TAG = "YourTag";
+```
+
 If you want to use the builder, make sure to overwrite the `.build()` function:
 ```java
 public static MyDialog build() {
