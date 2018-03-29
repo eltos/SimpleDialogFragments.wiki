@@ -58,7 +58,8 @@ show(FragmentActivity activity, String tag);
 ## Receiving results
 
 Let your activity or fragment implement the `OnDialogResultListener` to receive results.  
-Please note that the result listener **will only get called, if a tag was supplied** to the `show` method.
+Please note that before v2.3 the result listener was only called, if a tag was supplied to the `show` method.
+Starting with v2.3 the dialog's `TAG` field will be used as default tag.
 
 ```java
 
