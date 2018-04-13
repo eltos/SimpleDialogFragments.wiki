@@ -8,3 +8,10 @@
 [ ![Download](https://api.bintray.com/packages/eltos/simpledialogfragments/SimpleDialogFragment-api9/images/download.svg) ](https://bintray.com/eltos/simpledialogfragments/SimpleDialogFragment-api9/_latestVersion)
 
 _Compatibility of api-9 version is not guaranteed_
+
+
+
+# [JitPack](https://jitpack.io/#eltos/SimpleDialogFragments)
+
+### [`com.github.eltos:SimpleDialogFragments` ](https://jitpack.io/#eltos/SimpleDialogFragments)
+[![JitPack](https://jitpack.io/v/eltos/SimpleDialogFragments.svg)](https://jitpack.io/#eltos/SimpleDialogFragments)
