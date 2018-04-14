@@ -1,6 +1,6 @@
 # CheckBox dialog
 
-<img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecheckdialog.png"/>
+<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecheckdialog.png"/>
 
 *extends [CustomViewDialog](CustomViewDialog)*
 

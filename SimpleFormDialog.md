@@ -2,9 +2,9 @@
 
 *extends [CustomViewDialog](CustomViewDialog)*
 
-<img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simpleformdialog_login.jpg"/>
+<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog_login.jpg"/>
 <!--
-<img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simpleformdialog.jpg"/>
+<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog.jpg"/>
 -->
 
 A Dialog that can be used to create simple or more complex forms.

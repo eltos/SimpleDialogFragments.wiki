@@ -1,6 +1,6 @@
 # SimpleDialog
 
-<img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simpledialog.png"/>
+<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpledialog.png"/>
 
 1. Call the `build()` method of the dialog
 2. Customize the dialog as needed using the methods described below    

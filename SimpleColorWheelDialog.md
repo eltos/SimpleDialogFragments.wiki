@@ -1,6 +1,6 @@
 # Color wheel
 
-<img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecolorwheeldialog.png"/>
+<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecolorwheeldialog.png"/>
 
 *extends [CustomViewDialog](CustomViewDialog)*
 

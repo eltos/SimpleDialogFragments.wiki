@@ -3,7 +3,7 @@
 *extends [CustomListDialog](CustomListDialog)*
 
 
-<img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplelistdialog.png"/>
+<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialog.png"/>
 
 
 A ListDialog that displays text items.

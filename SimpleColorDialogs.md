@@ -2,7 +2,7 @@
 
 *extends [CustomListDialog](CustomListDialog)*
 
-<img width="40%" align="right" src="https://github.com/eltos/SimpleDialogFragments/blob/master/wiki/simplecolordialog.png"/>
+<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecolordialog.png"/>
 
 A Dialog that can be used to chose a color from a pallet. Also allows for custom colors using the ColorWheelDialog
   
