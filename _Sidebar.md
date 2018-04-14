@@ -1,4 +1,4 @@
-## [**Wiki**](Wiki)
+## [**Wiki**](Home)
 
 #### **[SimpleDialog](SimpleDialog)**  
 
