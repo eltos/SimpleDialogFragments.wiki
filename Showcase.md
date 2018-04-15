@@ -7,7 +7,7 @@
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecheckdialog.png"/>
 </th></tr>
 <tr><th>
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplepindialog.jpg"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplepindialog.png"/>
 </th><th>
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleemaildialog.png"/>
 </th></tr>
@@ -17,9 +17,9 @@
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecolorwheeldialog.png"/>
 </th></tr>
 <tr><th>
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog_login.jpg"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog_login.png"/>
 </th><th>
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpledialog_themed.jpg"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpledialog_themed.png"/>
 </th></tr>
 <tr><th>
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleinputdialogautocomplete.png"/>
@@ -27,9 +27,9 @@
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialogfilter.png"/>
 </th></tr>
 <tr><th>
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialog_multi.jpg"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialog_multi.png"/>
 </th><th>
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog.jpg"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog.png"/>
 </th></tr>
 <tr><th>
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpledatedialog.png"/>
