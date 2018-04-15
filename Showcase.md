@@ -7,7 +7,7 @@
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecheckdialog.png"/>
 </th></tr>
 <tr><th>
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplepindialog.jpg"/>
 </th><th>
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleemaildialog.png"/>
 </th></tr>
@@ -36,6 +36,10 @@
 </th><th>
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpletimedialog.png"/>
 </th></tr>
+<tr><th>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialog.png"/>
+</th><th>
 
+</th></tr>
 </table>
 
