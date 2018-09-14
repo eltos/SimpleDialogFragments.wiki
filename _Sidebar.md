@@ -18,6 +18,6 @@
  SimpleTimeDialog  
 
 
-### **[API](https://eltos.github.io/SimpleDialogFragments/latest_javadoc)**
+### **[API (javadoc)](https://eltos.github.io/SimpleDialogFragments/latest_javadoc)**
 ### **[Showcase](Showcase)**
 [Repository-Info](Repository-Info)
