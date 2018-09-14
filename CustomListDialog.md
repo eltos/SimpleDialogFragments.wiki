@@ -11,10 +11,13 @@ Extend this class to create a dialog with a custom ListView.
 `.choiceMode(int mode)`  
 Sets the mode to one of `NO_CHOICE`, `SINGLE_CHOICE`, `SINGLE_CHOICE_DIRECT` or `MULTI_CHOICE`.
 * **Choice preset**  
-`.choicePreset(int positions)`  
+`.choicePreset(int position)`  
 `.choicePreset(List<Integer> positions)`  
 `.choicePreset(int[] positions)`  
-Defines the initially checked item position in `SINGLE_CHOICE`- and `MULTI_CHOICE`-mode respectively.  
+`.choiceIdPreset(long id)`  
+`.choiceIdPreset(List<Long> ids)`  
+`.choiceIdPreset(long[] ids)`  
+Defines the initially checked item by position(s) or id(s) in `SINGLE_CHOICE` and `MULTI_CHOICE` mode respectively.  
 * **Control choice count**  
 `.choiceMin(int count)`  
 `.choiceMax(int count)`  
