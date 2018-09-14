@@ -12,6 +12,7 @@
  [SimpleColorWheelDialog](SimpleColorWheelDialog)  
  [SimpleListDialog](SimpleListDialog)  
  SimpleInputDialog  
+ SimplePinDialog  
  SimpleEMailDialog  
  SimpleDateDialog  
  SimpleTimeDialog  
