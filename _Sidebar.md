@@ -20,4 +20,3 @@
 
 ### **[API (javadoc)](https://eltos.github.io/SimpleDialogFragments)**
 ### **[Showcase](Showcase)**
-[Repository-Info](Repository-Info)
