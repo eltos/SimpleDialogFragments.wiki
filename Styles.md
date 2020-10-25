@@ -29,5 +29,5 @@ You can specify a global theme with the `alertDialogTheme` attribute (all dialog
 
 ### Per dialog
 
-You can set custom themes on a per-dialog-basis by using the `theme(int resId)` method. See [SimpleDialog](SimpleDialog).
+You can set custom themes on a per-dialog-basis by using the `theme(int resId)` method. See [[SimpleDialog]].
 
