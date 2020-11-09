@@ -18,5 +18,8 @@
  SimpleTimeDialog  
 
 
+[Styles](Styles)
+
+
 ### **[API (javadoc)](https://eltos.github.io/SimpleDialogFragments)**
 ### **[Showcase](Showcase)**
