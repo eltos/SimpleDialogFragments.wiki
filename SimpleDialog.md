@@ -90,3 +90,4 @@ Additional extras will be added depending on the dialog type (e.g. the entered t
 See type-specific documentation for details.
 
 Return `true` from this method if the result was handled, `false` otherwise.
+The result bundle will be passed on to each fragment in the hierarchy implementing the method up to the hosting activity until they got handled.
