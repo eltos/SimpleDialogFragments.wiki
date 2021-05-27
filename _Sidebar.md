@@ -15,7 +15,7 @@
  SimpleInputDialog  
  [SimpleListDialog](SimpleListDialog)  
  SimplePinDialog  
-[SimpleProgressDialog](SimpleProgressDialog)
+[SimpleProgressDialog](SimpleProgressDialog)  
  SimpleTimeDialog  
 
 
