@@ -10,7 +10,7 @@
  [SimpleColorWheelDialog](SimpleColorWheelDialog)  
  SimpleDateDialog  
  SimpleEMailDialog  
- [SimpleFormDialog](SimpleFormDialog)
+ [SimpleFormDialog](SimpleFormDialog)  
  [SimpleImageDialog](SimpleImageDialog)  
  SimpleInputDialog  
  [SimpleListDialog](SimpleListDialog)  
