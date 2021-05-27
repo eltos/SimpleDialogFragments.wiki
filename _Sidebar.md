@@ -6,20 +6,21 @@
  [CustomListDialog](CustomListDialog)  
 
  [SimpleCheckDialog](SimpleCheckDialog)  
- [SimpleImageDialog](SimpleImageDialog)  
- [SimpleFormDialog](SimpleFormDialog)
  [SimpleColorDialog](SimpleColorDialogs)  
  [SimpleColorWheelDialog](SimpleColorWheelDialog)  
- [SimpleListDialog](SimpleListDialog)  
- SimpleInputDialog  
- SimplePinDialog  
- SimpleEMailDialog  
  SimpleDateDialog  
+ SimpleEMailDialog  
+ [SimpleFormDialog](SimpleFormDialog)
+ [SimpleImageDialog](SimpleImageDialog)  
+ SimpleInputDialog  
+ [SimpleListDialog](SimpleListDialog)  
+ SimplePinDialog  
+[SimpleProgressDialog](SimpleProgressDialog)
  SimpleTimeDialog  
 
 
 [Styles](Styles)
 
 
-### **[API (javadoc)](https://eltos.github.io/SimpleDialogFragments)**
-### **[Showcase](Showcase)**
+### **[API (javadoc)](https://eltos.github.io/SimpleDialogFragments/javadoc)**
+### **[Showcase (screenshots)](Showcase)**
