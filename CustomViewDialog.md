@@ -1,6 +1,6 @@
 # Dialogs with custom views
 
-*extends [SimpleDialog](SimpleDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/CustomViewDialog.html)*
+*extends [SimpleDialog](SimpleDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/CustomViewDialog.html)*
 
 Extend this class to create a dialog with a custom view.
 
