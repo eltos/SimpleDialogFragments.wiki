@@ -1,26 +1,27 @@
 ## [**Wiki Contents**](Home)
 
-#### **[SimpleDialog](SimpleDialog)**  
+**[Javadoc API](https://eltos.github.io/SimpleDialogFragments/javadoc)**  
+[Screenshot gallery](Showcase)
 
- [CustomViewDialog](CustomViewDialog)  
- [CustomListDialog](CustomListDialog)  
+[SimpleDialog](SimpleDialog)  
+[CustomViewDialog](CustomViewDialog)  
+[CustomListDialog](CustomListDialog)  
 
- [SimpleCheckDialog](SimpleCheckDialog)  
- [SimpleColorDialog](SimpleColorDialogs)  
- [SimpleColorWheelDialog](SimpleColorWheelDialog)  
- SimpleDateDialog  
- SimpleEMailDialog  
- [SimpleFormDialog](SimpleFormDialog)  
- [SimpleImageDialog](SimpleImageDialog)  
- SimpleInputDialog  
- [SimpleListDialog](SimpleListDialog)  
- SimplePinDialog  
+[SimpleCheckDialog](SimpleCheckDialog)  
+[SimpleColorDialog](SimpleColorDialogs)  
+[SimpleColorWheelDialog](SimpleColorWheelDialog)  
+SimpleDateDialog  
+SimpleEMailDialog  
+[SimpleFormDialog](SimpleFormDialog)  
+[SimpleImageDialog](SimpleImageDialog)  
+SimpleInputDialog  
+[SimpleListDialog](SimpleListDialog)  
+SimplePinDialog  
 [SimpleProgressDialog](SimpleProgressDialog)  
- SimpleTimeDialog  
+SimpleTimeDialog  
 
 
-[Styles](Styles)
+[Styling dialogs](Styles)
 
 
-### **[API (javadoc)](https://eltos.github.io/SimpleDialogFragments/javadoc)**
-### **[Showcase (screenshots)](Showcase)**
+
