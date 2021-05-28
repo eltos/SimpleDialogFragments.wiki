@@ -1,6 +1,6 @@
 # Dialogs with custom views
 
-*extends [SimpleDialog](SimpleDialog)*
+*extends [SimpleDialog](SimpleDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/CustomViewDialog.html)*
 
 Extend this class to create a dialog with a custom view.
 
@@ -53,14 +53,17 @@ Simulates a positive button press e.g. due to an IME action.
 
 ```java
 protected void setPositiveButtonEnabled(boolean enabled)
+protected void setNegativeButtonEnabled(boolean enabled)
+protected void setNeutralButtonEnabled(boolean enabled)
 ```
-Updates the positive button state.
+En-/disables the respective button.
 
     
 ### Examples
 For exemplary use have a look at the following dialogs (which extend `CustomViewDialog`):
-- [SimpleCheckDialog](SimpleCheckDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/master/simpledialogfragment/src/main/java/eltos/simpledialogfragment/SimpleCheckDialog.java))
-- [SimpleImageDialog](SimpleImageDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/master/simpledialogfragment/src/main/java/eltos/simpledialogfragment/SimpleImageDialog.java))
-- [SimpleColorWheelDialog](SimpleColorWheelDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/master/simpledialogfragment/src/main/java/eltos/simpledialogfragment/color/SimpleColorWheelDialog.java))
-- [SimpleFormDialog](SimpleFormDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/master/simpledialogfragment/src/main/java/eltos/simpledialogfragment/form/SimpleFormDialog.java))
+- [SimpleCheckDialog](SimpleCheckDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/main/simpledialogfragments/src/main/java/eltos/simpledialogfragment/SimpleCheckDialog.java))
+- [SimpleImageDialog](SimpleImageDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/main/simpledialogfragments/src/main/java/eltos/simpledialogfragment/SimpleImageDialog.java))
+- [SimpleColorWheelDialog](SimpleColorWheelDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/main/simpledialogfragments/src/main/java/eltos/simpledialogfragment/color/SimpleColorWheelDialog.java))
+- [SimpleFormDialog](SimpleFormDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/main/simpledialogfragments/src/main/java/eltos/simpledialogfragment/form/SimpleFormDialog.java))
+- [SimpleProgressDialog](SimpleProgressDialog) ([source code](https://github.com/eltos/SimpleDialogFragments/blob/main/simpledialogfragments/src/main/java/eltos/simpledialogfragment/SimpleProgressDialog.java))
 - ...
