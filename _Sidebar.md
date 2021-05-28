@@ -1,4 +1,4 @@
-## [**Wiki Contents**](Home)
+## [**Wiki**](Home)
 
 **[Javadoc API](https://eltos.github.io/SimpleDialogFragments/javadoc)**  
 [Screenshot gallery](Showcase)
