@@ -1,6 +1,6 @@
 # Form dialog
 
-*extends [CustomViewDialog](CustomViewDialog)*
+*extends [CustomViewDialog](CustomViewDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/SimpleFormDialog.html)*
 
 <img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog_login.png"/>
 <!--
