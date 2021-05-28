@@ -8,7 +8,7 @@
 [CustomListDialog](CustomListDialog)  
 
 [SimpleCheckDialog](SimpleCheckDialog)  
-[SimpleColorDialog](SimpleColorDialogs)  
+[SimpleColorDialog](SimpleColorDialog)  
 [SimpleColorWheelDialog](SimpleColorWheelDialog)  
 SimpleDateDialog  
 SimpleEMailDialog  
