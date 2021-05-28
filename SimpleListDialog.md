@@ -1,12 +1,13 @@
 # List single- and multi-choice dialog
 
-*extends [CustomListDialog](CustomListDialog)*
+*extends [CustomListDialog](CustomListDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/list/SimpleListDialog.html)*
 
 
 <img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialog.png"/>
 
 
 A ListDialog that displays text items.
+Single choice, direct single choice and multi choice are supported
 
 ## Building dialogs
 
