@@ -2,7 +2,7 @@
 
 <img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecolorwheeldialog.png"/>
 
-*extends [CustomViewDialog](CustomViewDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/color/SimpleColorWheelDialog.html)*
+*extends [CustomViewDialog](CustomViewDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/color/SimpleColorWheelDialog.html)*
 
 A dialog with a stylish and intuitive HSV color picker
 
