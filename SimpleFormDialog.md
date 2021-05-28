@@ -1,6 +1,6 @@
 # Form dialog
 
-*extends [CustomViewDialog](CustomViewDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/SimpleFormDialog.html)*
+*extends [CustomViewDialog](CustomViewDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/form/SimpleFormDialog.html)*
 
 
 <img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog_login.png"/>
@@ -44,7 +44,7 @@ SimpleFormDialog.build()
 
 ### FormElements
 
-*[Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/SimpleFormDialog.html)*
+*[Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/form/SimpleFormDialog.html)*
 
 FormElements can be added using the `.fields(FormElement...)` method as shown above.
   
@@ -53,17 +53,17 @@ You can also mark every form element as required, so that the user cannot contin
   
 The following predefined FormElements exists, but new ones can be created easily by extending the `FormElement` and `FormElementViewHolder` classes:
 
-* **Input fields** [`Input`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/Input.html)  
+* **Input fields** [`Input`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/form/Input.html)  
   *Options*: InputType, hint, initial text, min/max length, suggestions, password visibility toggle button, input validation (see below)  
   *Required flag*: requires this field to contain non white-space text
-* **Checkboxes** [`Check`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/Check.html)  
+* **Checkboxes** [`Check`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/form/Check.html)  
   *Options*: Label, initial state  
   *Required flag*: requires this field to be checked
-* **Spinners** [`Spinner`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/Spinner.html)  
+* **Spinners** [`Spinner`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/form/Spinner.html)  
   *Options*: Items, label, place-holder text if nothing is selected, initially selected item  
   *Required flag*: requires a value to be chosen. This will remove the place-holder text from the list of choice
-* **Color picker** [`ColorField`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/ColorField.html)
-* **Text hint** [`Hint`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/Hint.html)
+* **Color picker** [`ColorField`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/form/ColorField.html)
+* **Text hint** [`Hint`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/form/Hint.html)
 
 ### Input validation
 
@@ -82,7 +82,7 @@ There are several possibilities to validate user input and display error message
   `.validatePatternLetters()` – Only allows for the 26 letters A-Z (either lower- or uppercase)  
   `.validatePatternAlphanumeric()` – Like the above, but also allows for numbers
 * **Custom validation**  
-  If neither of the above suits your needs, you can make use of the [`SimpleFormDialog.InputValidator`](https://eltos.github.io/SimpleDialogFragments/v2.0/javadoc/index.html?eltos/simpledialogfragment/form/SimpleFormDialog.InputValidator.html).  
+  If neither of the above suits your needs, you can make use of the [`SimpleFormDialog.InputValidator`](https://eltos.github.io/SimpleDialogFragments/v2.0/javadoc/eltos/simpledialogfragment/form/SimpleFormDialog.InputValidator.html).  
   Let the fragment or activity were you show your dialog implement this Interface and overwrite the callback method `.validate` that will be called for validation (other validations will still be performed). If the input is valid you should return `null` from this callback. Otherwise, the returned string will be displayed as an error message.
   
 
