@@ -2,10 +2,8 @@
 
 *extends [CustomViewDialog](CustomViewDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/SimpleFormDialog.html)*
 
+
 <img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog_login.png"/>
-<!--
-<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog.png"/>
--->
 
 A Dialog that can be used to create simple or more complex forms.
   
@@ -20,6 +18,9 @@ It is also simple to use custom layout containers like [`FlexboxLayout`](https:/
 ## Building dialogs
 
 ### Examples
+
+<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog.png"/>
+
 ```java
 SimpleFormDialog.buildLogin(USERNAME, PASSWORD)
                 .show(this, LOGIN_DIALOG);
@@ -43,6 +44,8 @@ SimpleFormDialog.build()
 
 ### FormElements
 
+*[Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/SimpleFormDialog.html)*
+
 FormElements can be added using the `.fields(FormElement...)` method as shown above.
   
 Each FormElement gets assigned a custom key-string when created. You can receive the entered value in `onResult` using this key (see below).  
@@ -50,15 +53,17 @@ You can also mark every form element as required, so that the user cannot contin
   
 The following predefined FormElements exists, but new ones can be created easily by extending the `FormElement` and `FormElementViewHolder` classes:
 
-* **Input fields** `Input`  
+* **Input fields** [`Input`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/Input.html)  
   *Options*: InputType, hint, initial text, min/max length, suggestions, password visibility toggle button, input validation (see below)  
   *Required flag*: requires this field to contain non white-space text
-* **Checkboxes** `Check`  
+* **Checkboxes** [`Check`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/Check.html)  
   *Options*: Label, initial state  
   *Required flag*: requires this field to be checked
-* **Spinners** `Spinner`  
+* **Spinners** [`Spinner`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/Spinner.html)  
   *Options*: Items, label, place-holder text if nothing is selected, initially selected item  
   *Required flag*: requires a value to be chosen. This will remove the place-holder text from the list of choice
+* **Color picker** [`ColorField`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/ColorField.html)
+* **Text hint** [`Hint`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/form/Hint.html)
 
 ### Input validation
 
