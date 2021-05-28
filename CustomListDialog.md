@@ -1,6 +1,6 @@
 # Dialogs with custom lists
 
-*extends [CustomViewDialog](CustomViewDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/list/CustomListDialog.html)*
+*extends [CustomViewDialog](CustomViewDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/list/CustomListDialog.html)*
 
 Extend this class to create a dialog with a custom ListView.
 
