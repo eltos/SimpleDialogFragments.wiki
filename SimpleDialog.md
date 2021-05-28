@@ -2,7 +2,7 @@
 
 <img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpledialog.png"/>
 
-*[Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/SimpleDialog.html)*
+*[Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleDialog.html)*
 
 
 1. Call the `build()` method of the dialog
