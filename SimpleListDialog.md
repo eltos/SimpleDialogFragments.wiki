@@ -1,6 +1,6 @@
 # List single- and multi-choice dialog
 
-*extends [CustomListDialog](CustomListDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/list/SimpleListDialog.html)*
+*extends [CustomListDialog](CustomListDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/list/SimpleListDialog.html)*
 
 
 <img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialog.png"/>
