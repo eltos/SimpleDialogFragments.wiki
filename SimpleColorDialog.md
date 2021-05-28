@@ -1,6 +1,6 @@
-# Color picker
+# Color palette picker
 
-*extends [CustomListDialog](CustomListDialog)*
+*extends [CustomListDialog](CustomListDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/color/SimpleColorDialog.html)*
 
 <img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecolordialog.png"/>
 
