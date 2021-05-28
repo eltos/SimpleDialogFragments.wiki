@@ -44,7 +44,7 @@ SimpleFormDialog.build()
 
 ### FormElements
 
-*[Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/form/SimpleFormDialog.html)*
+*[Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/form/FormElement.html)*
 
 FormElements can be added using the `.fields(FormElement...)` method as shown above.
   
@@ -82,7 +82,7 @@ There are several possibilities to validate user input and display error message
   `.validatePatternLetters()` – Only allows for the 26 letters A-Z (either lower- or uppercase)  
   `.validatePatternAlphanumeric()` – Like the above, but also allows for numbers
 * **Custom validation**  
-  If neither of the above suits your needs, you can make use of the [`SimpleFormDialog.InputValidator`](https://eltos.github.io/SimpleDialogFragments/v2.0/javadoc/eltos/simpledialogfragment/form/SimpleFormDialog.InputValidator.html).  
+  If neither of the above suits your needs, you can make use of the [`SimpleFormDialog.InputValidator`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/form/SimpleFormDialog.InputValidator.html).  
   Let the fragment or activity were you show your dialog implement this Interface and overwrite the callback method `.validate` that will be called for validation (other validations will still be performed). If the input is valid you should return `null` from this callback. Otherwise, the returned string will be displayed as an error message.
   
 
