@@ -2,8 +2,7 @@
 
 <img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleprogressdialog_indeterminate.png"/>
 
-*extends [CustomViewDialog](CustomViewDialog)*  
-*Added in [v3.4](https://github.com/eltos/SimpleDialogFragments/releases/tag/v3.4)*
+*extends [CustomViewDialog](CustomViewDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/SimpleProgressDialog.html), added in [v3.4](https://github.com/eltos/SimpleDialogFragments/releases/tag/v3.4)*
 
 A dialog showing a progress
 
@@ -75,7 +74,7 @@ These methods can be called either before the dialog is shown or afterwards.
 
 ## Working with AsyncTask
 
-Derive a task from `SimpleProgressTask`.
+Derive a task from [`SimpleProgressTask`](https://eltos.github.io/SimpleDialogFragments/javadoc/index.html?eltos/simpledialogfragment/SimpleProgressTask.html).
 ```java
 static class MyProgressTask extends SimpleProgressTask<Void, Integer, Void> {
     @Override
