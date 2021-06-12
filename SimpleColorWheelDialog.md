@@ -20,7 +20,15 @@ SimpleColorWheelDialog.build()
 
 * **Initial color**  
 `.color(int color)`  
-When defined, an second color pad showing the *old* color will be shown and the wheel will be initialised to this color.
+When defined, a second color pad showing the *old* color will be shown and the wheel will be initialised to this color.
 * **Transparency**   
 `alpha(boolean enabled)`  
-Weather or not to allow for transparent colors. When enabled, a slider for the alpha value will be displayed.  
+Whether to allow for transparent colors. When enabled, a slider for the alpha value will be displayed.  
+
+## Receiving results
+See [Receiving results from SimpleDialog](https://github.com/eltos/SimpleDialogFragments/wiki/SimpleDialog#receiving-results).
+The `extras` Bundle returned will contain the following keys:
+
+```java
+@ColorInt int SimpleColorWheelDialog.COLOR    // The color chosen
+```
