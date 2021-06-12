@@ -37,11 +37,16 @@ Use a custom set of objects extending SimpleListItem and overwrite it's `getStri
 
 
 ## Receiving results
-
-Additionally to the results of the [CustomListDialog](CustomListDialog#receiving-results), these are returned:
+See [Receiving results from SimpleDialog](https://github.com/eltos/SimpleDialogFragments/wiki/SimpleDialog#receiving-results).
+The `extras` Bundle returned will contain the keys for each field as specified when the dialog was created. i.e.:
 
 ```java
-ArrayList<String> SELECTED_LABELS       // Selected Labels (except in `NO_CHOICE`-mode)
-           String SELECTED_SINGLE_LABEL // Selected Label (only for `SINGLE_CHOICE`- and `SINGLE_CHOICE_DIRECT`-mode)
+// Selected IDs or labels (except in `NO_CHOICE`-mode)
+ArrayList<String> labels = extras.getStringArrayList(SimpleListDialog.SELECTED_LABELS);
+long[] ids = extras.getLongArray(SimpleListDialog.SELECTED_IDS); // derived from CustomListDialog
+
+// Selected ID or label (only for `SINGLE_CHOICE`- and `SINGLE_CHOICE_DIRECT`-mode)
+String label = extras.getString(SimpleListDialog.SELECTED_SINGLE_LABEL);
+long id = extras.getLong(SimpleListDialog.SELECTED_SINGLE_ID);  // derived from CustomListDialog
 ```
 
