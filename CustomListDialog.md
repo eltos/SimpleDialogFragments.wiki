@@ -56,7 +56,8 @@ Overwrite these methods to react on clicks and long clicks on list items (option
 
 ## Receiving results
 
-The Bundle returned from this dialog will contain the following extras depending on the choice
+See [Receiving results from SimpleDialog](https://github.com/eltos/SimpleDialogFragments/wiki/SimpleDialog#receiving-results).
+The `extras` Bundle returned will contain the following keys depending on the choice type:
 
 
 ```java
