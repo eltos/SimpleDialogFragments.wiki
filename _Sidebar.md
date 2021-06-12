@@ -3,7 +3,7 @@
 **[Javadoc API](https://eltos.github.io/SimpleDialogFragments/javadoc)**  
 [Screenshot gallery](Showcase)
 
-[SimpleDialog](SimpleDialog)  
+**[SimpleDialog](SimpleDialog)**  
 [CustomViewDialog](CustomViewDialog)  
 [CustomListDialog](CustomListDialog)  
 
