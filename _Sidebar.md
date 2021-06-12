@@ -1,7 +1,8 @@
 ## [**Wiki**](Home)
 
 **[Javadoc API](https://eltos.github.io/SimpleDialogFragments/javadoc)**  
-[Screenshot gallery](Showcase)
+[Screenshot gallery](Showcase)  
+[Examples](https://github.com/eltos/SimpleDialogFragments/blob/main/testApp/src/main/java/eltos/simpledialogfragments/MainActivity.java#L150)
 
 **[SimpleDialog](SimpleDialog)**  
 [CustomViewDialog](CustomViewDialog)  
