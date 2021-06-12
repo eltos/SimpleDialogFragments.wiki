@@ -7,6 +7,7 @@
 **[SimpleDialog](SimpleDialog)**  
 [CustomViewDialog](CustomViewDialog)  
 [CustomListDialog](CustomListDialog)  
+[Styling dialogs](Styles)  
 
 [SimpleCheckDialog](SimpleCheckDialog)  
 [SimpleColorDialog](SimpleColorDialog)  
@@ -22,7 +23,6 @@ SimplePinDialog
 SimpleTimeDialog  
 
 
-[Styling dialogs](Styles)
 
 
 
