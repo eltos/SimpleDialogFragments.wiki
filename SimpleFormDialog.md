@@ -8,10 +8,10 @@
 A Dialog that can be used to create simple or more complex forms.
   
 One can either use one of the following predefined dialogs or use an arbitrary combination of fields as shown below.
-* Login dialog (username or email)
-* Email input
-* Password input
-* Number input
+* Login dialog: `SimpleFormDialog.buildLogin(...)` or `.buildLoginEmail(...)`
+* Email input: `SimpleFormDialog.buildEmailInput(...)`
+* Password or pin input: `SimpleFormDialog.buildPasswordInput(...)` or `.buildPinCodeInput(...)`
+* Number input: `SimpleFormDialog.buildNumberInput(...)`
 
 It is also simple to use custom layout containers like [`FlexboxLayout`](https://github.com/google/flexbox-layout) by extending this dialog (see [#17](https://github.com/eltos/SimpleDialogFragments/pull/17#issuecomment-354290856)).
 
