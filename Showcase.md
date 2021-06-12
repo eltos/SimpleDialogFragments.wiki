@@ -38,7 +38,7 @@ Download the **testApp Demo APK** from the [release page](https://github.com/elt
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog_login.png"/>
 </th><th>
 
-[SimpleDialog](SimpleDialog) with custom theme
+[SimpleDialog](SimpleDialog) with [custom theme](Styles)
 <img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpledialog_themed.png"/>
 </th></tr>
 
