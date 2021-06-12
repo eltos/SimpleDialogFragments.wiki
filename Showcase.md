@@ -1,4 +1,4 @@
-Download the testApp from the [release page](https://github.com/eltos/SimpleDialogFragments/releases) or have a look at the screenshots below
+Download the **testApp Demo APK** from the [release page](https://github.com/eltos/SimpleDialogFragments/releases) or have a look at the screenshots below
 
 <table>
 <tr><th>
