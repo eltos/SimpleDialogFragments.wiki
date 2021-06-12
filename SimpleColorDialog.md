@@ -34,8 +34,9 @@ SimpleColorDialog.build()
 
 
 ## Receiving results
+See [Receiving results from SimpleDialog](https://github.com/eltos/SimpleDialogFragments/wiki/SimpleDialog#receiving-results).
+The `extras` Bundle returned will contain the following keys:
 
-The Bundle returned from this dialog will contain the following extras
 ```java
 @ColorInt int COLOR    // The color chosen
 ```
