@@ -32,7 +32,7 @@ Sets the scale type to one of:
  * `Scale.SCROLL_VERTICAL`:   scales the image up, allowing vertical scrolling
 
 ### Image creators
-To avoid `android.os.TransactionTooLargeException` for large bitmaps passing a Bitmap directly is deprecated. Instead, pass a class that implements one of `BitmapCreator`, `DrawableCreator` or `IconCreator`.
+To avoid `android.os.TransactionTooLargeException` for large bitmaps passing a Bitmap directly is deprecated. Instead, pass an uri or resource or a class that implements one of `BitmapCreator`, `DrawableCreator` or `IconCreator`.
 
 ### Theme
 Note that you have to use a **special theme** as parent when styling this dialog.  
