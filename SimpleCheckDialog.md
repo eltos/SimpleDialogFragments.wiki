@@ -39,5 +39,5 @@ See [Receiving results from SimpleDialog](https://github.com/eltos/SimpleDialogF
 The `extras` Bundle returned will contain the following keys:
 
 ```java
-boolean CHECKED    // Weather the checkbox was checked
+boolean checked = extras.getBoolean(CHECKED);    // If the checkbox was checked
 ```
