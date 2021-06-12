@@ -35,8 +35,9 @@ SimpleCheckDialog.build()
 If set to true, the positive button will be disabled as long as the checkbox is not checked.
 
 ## Receiving results
+See [Receiving results from SimpleDialog](https://github.com/eltos/SimpleDialogFragments/wiki/SimpleDialog#receiving-results).
+The `extras` Bundle returned will contain the following keys:
 
-The Bundle returned from this dialog will contain the following extras
 ```java
-boolean CHECKED    // Weather the checkbox was finally checked
+boolean CHECKED    // Weather the checkbox was checked
 ```
