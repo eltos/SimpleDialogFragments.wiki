@@ -30,5 +30,5 @@ See [Receiving results from SimpleDialog](https://github.com/eltos/SimpleDialogF
 The `extras` Bundle returned will contain the following keys:
 
 ```java
-@ColorInt int SimpleColorWheelDialog.COLOR    // The color chosen
+@ColorInt int color = extras.getInt(SimpleColorWheelDialog.COLOR);  // The color chosen
 ```
