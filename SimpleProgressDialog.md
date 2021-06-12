@@ -58,7 +58,7 @@ See also [CustomViewDialog](CustomViewDialog)
 
 ## Updating the progress
 
-These methods can be called either before the dialog is shown or afterwards.
+These methods can be called either before the dialog is shown or while it is being shown.
 
 **Progress**  
 `.updateProgress(int progress)`  
@@ -69,7 +69,7 @@ These methods can be called either before the dialog is shown or afterwards.
 `.updateFinished()`  
 
 **Text**  
-`.updateProgressText(String text)` for a short text, e.g. 5% or 8MB (by default, this shows the progress unless manually set)  
+`.updateProgressText(String text)` for a short text, e.g. 5% or 8MB (by default, this shows the progress in percent unless manually set)  
 `.updateInfoText(String text)` for a longer text, e.g. "Loading data…" or "5 seconds left"
 
 ## Working with AsyncTask
@@ -79,10 +79,11 @@ Derive a task from [`SimpleProgressTask`](https://eltos.github.io/SimpleDialogFr
 static class MyProgressTask extends SimpleProgressTask<Void, Integer, Void> {
     @Override
     protected Void doInBackground(Void... voids) {
+        publishProgress(-1); // Indeterminate
         publishProgress(10); // 10% progress
         publishProgress(100, 500);  // 100/500 = 20% progress
         publishProgress(20, 100, 40);  // 20% primary and 40% secondary progress
-        // ...
+        // ... you can also set text via publishProgess(...), see javadoc for details
     }
     // if required, the full spectra of `mDialog.updateXXX(...)` methods can be called from a custom `onProgressUpdate` implementation
 }
@@ -96,13 +97,13 @@ task.execute();
 SimpleProgressDialog.bar()
         .title("...")
         .msg("...")
-        .task(task, cancelable, autoDismiss) // optional cancel button and auto-dismiss functionality
+        .task(task, isCancelable, isAutoDismissed) // optional cancel button and auto-dismiss functionality
         .show(this);
 ```
 
-If `cancelable` is set and the cancel button is pressed, the task is canceled with `mayInterruptIfRunning=false`, so make sure to frequently check for `ìsCancelled()` in your tasks `doInBackground` method.  
-If `autoDismiss` is set, the dialog will be dismissed once the task is finished and the `onResult` method will be called with `which=SimpleProgressDialog.COMPLETED`.
+If `isCancelable` is set and the cancel button is pressed, the task is canceled with `mayInterruptIfRunning=false`, so make sure to frequently check for `ìsCancelled()` in your tasks `doInBackground` method.  
+If `isAutoDismissed` is set, the dialog will be dismissed once the task is finished and the `onResult` method will be called with `which=SimpleProgressDialog.COMPLETED`.
 
 ## Receiving results
 
-See [SimpleDialog](SimpleDialog#receiving-results)
+See [SimpleDialog](SimpleDialog#receiving-results) and note the special `which=SimpleProgressDialog.COMPLETED` for auto-dismissed AsyncTasks.
