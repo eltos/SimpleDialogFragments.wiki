@@ -90,12 +90,13 @@ There are several possibilities to validate user input and display error message
 
 ## Receiving results
 
-In [`onResults`](SimpleDialog#receiving-results) get the entered values from the Bundle using the keys set when the dialog was created like this:
+See [Receiving results from SimpleDialog](https://github.com/eltos/SimpleDialogFragments/wiki/SimpleDialog#receiving-results).
+The `extras` Bundle returned will contain the keys for each field as specified when the dialog was created. i.e.:
 
 ```java
-String text = extras.getString(INPUT_KEY);
-boolean checked = extras.getBoolean(CHECKBOX_KEY);
-int selected = extras.getInt(SPINNER_KEY);
+String text = extras.getString(MY_INPUT_KEY);
+boolean checked = extras.getBoolean(MY_CHECKBOX_KEY);
+int selected = extras.getInt(MY_SPINNER_KEY);
+Date date = new Date(extras.getLong(MY_DATETIME_KEY));
+int color = extras.getInt(MY_COLOR_KEY);
 ```
-
-*See [SimpleDialog](SimpleDialog#receiving-results)*
