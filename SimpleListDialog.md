@@ -27,7 +27,7 @@ All of [CustomListDialog](CustomListDialog#available-customizations) plus:
 
 * **Labels**  
 `.items(String[] labels)`  
-`.items(Context context, @ArrayRes int labelArrayResourceIds)`
+`.items(Context context, @ArrayRes int labelArrayResourceIds)`  
 `.items(Context context, int[] labelsResourceIds)`  
 `.items(String[] labels, long[] ids)`  
 Populate the list with the labels provided (either Strings or android resource ids). Optionally, an array of ids can be used to identify which labels were selected in `onResult`.  
