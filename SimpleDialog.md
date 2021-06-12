@@ -4,10 +4,13 @@
 
 *[Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleDialog.html)*
 
+This is the base class for all dialogs in this library. This wiki page describes the basic usage which applies to all derived subclasses.
 
-1. Call the `build()` method of the dialog
+To use a dialog:
+1. Call the static `build()` method of the dialog
 2. Customize the dialog as needed using the methods described below    
-3. Show the dialog via `show()`    
+3. Show the dialog via `show()` or `show(this, TAG)`    
+4. Retrieve results with the `OnDialogResultListener` as described below
 
 ## Building dialogs
 
@@ -48,7 +51,7 @@ Supply additional extras that are added to the results (see [Receiving results](
 ## Showing dialogs
 
 Use these methods to display the dialog in your activity or fragment.  
-The tag is required, if you want to get results from your dialog (see [Receiving results](#receiving-results)).
+The **tag is required to get results** from your dialog (see [Receiving results](#receiving-results)).
 The methods without a tag are only meant for simple informative dialogs. 
 
 ```java
@@ -60,17 +63,30 @@ show(FragmentActivity activity, String tag);
 
 ## Receiving results
 
-Let your activity or fragment implement the `OnDialogResultListener` to receive results.  
-**Please note** that the result listener is only called, if a tag was supplied to the `show` method.
-In a future version, we might use the dialog's `TAG` as default tag instead.
+Let your activity or fragment implement the [`SimpleDialog.OnDialogResultListener`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleDialog.OnDialogResultListener.html) to receive results.  
+Please note that the result listener is **only called, if a tag was supplied** to the `show` method.
+In a future version, we might use the dialog's `TAG` attribute as the default tag.
+
+Parameters:
+-    `dialogTag` - the tag passed to `SimpleDialog.show(...)`
+-    `which` - result type, one of `BUTTON_POSITIVE`, `BUTTON_NEGATIVE`, `BUTTON_NEUTRAL`, `CANCELED`
+-    `extras` - Bundle containing all extras supplied via `SimpleDialog.extra(...)` when the dialog was built.
+Additional extras will be added depending on the dialog type (e.g. the entered text for an input-dialog).
+See dialog specific documentation for details.
+
+
+You should return `true` if the result was handled, otherwise the results are passed on to the next fragment in the fragment hierarchy up to the hosting activity until they got handled.
 
 
 ```java
-
 @Override
 public boolean onResult(@NonNull String dialogTag, int which, @NonNull Bundle extras) {
 
     if (MY_DIALOG_TAG.equals(dialogTag)){
+
+        // get extras if applicable, i.e. user input
+        // int color = extras.getInt(SimpleColorDialog.COLOR);
+
         switch(which){
             case BUTTON_POSITIVE:
                 // ...
@@ -80,17 +96,10 @@ public boolean onResult(@NonNull String dialogTag, int which, @NonNull Bundle ex
                 break;
             // ...
         }
-        return true;
+        return true;  // dialog result was handeled
     }
-
     return false;
 }
 
 ```
 
-The `extras` Bundle will contain all extras supplied when building the dialog.
-Additional extras will be added depending on the dialog type (e.g. the entered text for an input-dialog).
-See type-specific documentation for details.
-
-Return `true` from this method if the result was handled, `false` otherwise.
-The result bundle will be passed on to each fragment in the hierarchy implementing the method up to the hosting activity until they got handled.
