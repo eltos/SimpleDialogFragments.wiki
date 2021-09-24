@@ -10,53 +10,105 @@ It is strongly recommended to create a TAG field which will be used as a default
 public static final String TAG = "YourTag";
 ```
 
-If you want to use the builder, make sure to overwrite the `.build()` function:
+If you want to use the builder, make sure to overwrite the `.build()` function (it might come handy for setting some presets):
 ```java
 public static MyDialog build() {
-    return new MyDialog();
+    return new MyDialog()
+            .title(R.string.myDialogTitle)
+            .pos(R.string.myPositiveButtonText)
+            .neut(R.string.myNeutralButtonText);
 }
 ```
 
 ### Inflate view
+Inflate, setup and return your custom view in `onCreateContentView`.  
+For inflating, use one of the provided `inflate(...)` functions to make sure custom theme attributes are applied correctly. 
 
 ```java
-protected abstract View onCreateContentView(Bundle savedInstanceState)
+@Override
+public View onCreateContentView(Bundle savedInstanceState){
+    // inflate and set your custom view here
+    View view = inflate(R.layout.my_custom_view_layout);
+    
+    // Some example code
+    mCheckBox = (CheckBox) view.findViewById(R.id.checkBox);
+    if (savedInstanceState != null){
+        mCheckBox.setChecked(savedInstanceState.getBoolean(CHECKED, false));
+    } else {
+        mCheckBox.setChecked(getArguments().getBoolean(CHECKED, false));
+    }
+    mCheckBox.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+        @Override
+        public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+            //...
+        }
+    });
+
+    return view;
+}
 ```
 
-Inflate, setup and return your custom view here.  
-For inflating, use one of the provided `inflate(...)` functions to make sure custom theme attributes are applied correctly. 
 
 
 ### Providing results
 
+Overwrite this method to return a `Bundle` that will be merged into the results returned by `OnDialogResultListener.onResult`.
 ```java
-protected Bundle onResult(int which)
+@Override
+public Bundle onResult(int which) {
+    Bundle result = new Bundle();
+    result.putBoolean(CHECKED, mCheckBox.isChecked());
+    return result;
+})
 ```
 
-Overwrite this method to return a Bundle that will be merged into the results returned by `OnDialogResultListener.onResult`.
 
-### Various
-```java
-protected void onDialogShown()
-```
-Overwrite this method to take action once the dialog is shown such as settings the initial state of the positive button (see below) or an input focus.
+### Modifying buttons behaviour
 
+These methods can be used to modify button behaviour:
 ```java
+/**
+ * Overwrite this method to catch positive button presses,
+ * e.g. if you need to verify input by the user
+ */
 protected boolean acceptsPositiveButtonPress()
-```
-Overwrite and return false from this function if you don't want the dialog to be closed yet, for example due to an invalid user input.
 
-```java
-protected void pressPositiveButton()
-```
-Simulates a positive button press e.g. due to an IME action.
-
-```java
+/**
+ * Call these methods to enable or disable the respective buttons
+ */     
 protected void setPositiveButtonEnabled(boolean enabled)
 protected void setNegativeButtonEnabled(boolean enabled)
 protected void setNeutralButtonEnabled(boolean enabled)
+
+/*
+ * Simulates a positive button press e.g. due to an IME action.
+ */
+protected void pressPositiveButton()
 ```
-En-/disables the respective button.
+
+For full control, you can use the `onDialogShown()` method.
+Overwrite this method to take action once the dialog is shown such as settings the initial state of the positive button (see below), an input focus, or customizing the click listeners on the buttons. You can retrieve the buttons from here using `getPositiveButton()`, `getNegativeButton()` and `getNeutralButton()`. Please note that these methods will return null until the dialog was shown.
+```java
+@Override
+protected void onDialogShown() {
+    setPositiveButtonEnabled(false);
+    Button button = getNeutralButton();
+    if (button != null) {
+        button.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                // neutral button pressed, do something custom or just dismiss the dialog and call the result listener as default
+                getDialog().dismiss();
+                callResultListener(DialogInterface.BUTTON_NEUTRAL, null);
+            }
+        });
+    }
+}
+```
+
+
+
+
 
     
 ### Examples
