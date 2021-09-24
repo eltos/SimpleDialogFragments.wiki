@@ -4,7 +4,7 @@
 
 Extend this class to create a dialog with a custom view.
 
-### Requirements
+### General
 It is strongly recommended to create a TAG field which will be used as a default tag for receiving results:
 ```java
 public static final String TAG = "YourTag";
@@ -20,6 +20,18 @@ public static MyDialog build() {
 }
 ```
 
+### Custom attributes
+
+To make sure custom attributes are persistent across rotation changes, use the `setArg(...)` methods provided to set the value, and retrieve the values via one of `getArgString(...)`, `getArgs().get(...)` later on (see below).
+```java
+protected static final String CHECKBOX_LABEL = "simpleCheckDialog.check_label";
+
+public MyDialog label(String checkBoxLabel){
+    return setArg(CHECKBOX_LABEL, checkBoxLabel);
+}
+```
+
+
 ### Inflate view
 Inflate, setup and return your custom view in `onCreateContentView`.  
 For inflating, use one of the provided `inflate(...)` functions to make sure custom theme attributes are applied correctly. 
@@ -27,6 +39,7 @@ For inflating, use one of the provided `inflate(...)` functions to make sure cus
 ```java
 @Override
 public View onCreateContentView(Bundle savedInstanceState){
+
     // inflate and set your custom view here
     View view = inflate(R.layout.my_custom_view_layout);
     
@@ -35,7 +48,7 @@ public View onCreateContentView(Bundle savedInstanceState){
     if (savedInstanceState != null){
         mCheckBox.setChecked(savedInstanceState.getBoolean(CHECKED, false));
     } else {
-        mCheckBox.setChecked(getArguments().getBoolean(CHECKED, false));
+        mCheckBox.setChecked(getArgs().getBoolean(CHECKED, false));
     }
     mCheckBox.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
         @Override
@@ -91,8 +104,11 @@ Overwrite this method to take action once the dialog is shown such as settings t
 ```java
 @Override
 protected void onDialogShown() {
+
     setPositiveButtonEnabled(false);
+
     Button button = getNeutralButton();
+
     if (button != null) {
         button.setOnClickListener(new View.OnClickListener() {
             @Override
