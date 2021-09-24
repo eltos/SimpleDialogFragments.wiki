@@ -63,7 +63,7 @@ show(FragmentActivity activity, String tag);
 
 ## Receiving results
 
-Let your activity or fragment implement the [`SimpleDialog.OnDialogResultListener`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleDialog.OnDialogResultListener.html) to receive results.  
+Let the activity or fragment where you show the dialog (or any up the fragment hierarchy) implement the [`SimpleDialog.OnDialogResultListener`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleDialog.OnDialogResultListener.html) to receive results.  
 Please note that the result listener is **only called, if a tag was supplied** to the `show` method.
 In a future version, we might use the dialog's `TAG` attribute as the default tag.
 
