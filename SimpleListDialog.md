@@ -34,6 +34,9 @@ Populate the list with the labels provided (either Strings or android resource i
 * **Items**  
 `items(ArrayList<? extends SimpleListItem> items)`  
 Use a custom set of objects extending SimpleListItem and overwrite it's `getString()` and (optionally) `getId()` method.
+* **Layout**
+`layout(int layout)`  
+Customize the item layout (one of the many presets available or a custom layout resource)
 
 
 ## Receiving results
