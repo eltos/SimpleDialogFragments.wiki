@@ -13,12 +13,17 @@ Single choice, direct single choice and multi choice are supported
 
 ### Example
 ```java
-CustomListDialog.build()
+SimpleListDialog.build()
                 .title(R.string.select_one)
                 .items(context, new int[]{R.string.choiceA, R.string.choiceB, R.string.choiceC})
-                .choiceMode(SINGLE_CHOICE)
+                .choiceMode(SimpleListDialog.SINGLE_CHOICE) // or SimpleListDialog.SINGLE_CHOICE_DIRECT or SimpleListDialog.MULTI_CHOICE
+                .choicePreset(1)
+                .choiceMin(1).choiceMax(5) // useful to limit multi choice number
+                .filterable(true) // to show text search field
                 .show(Activity.this, DIALOG_1);
 ```
+
+_More examples in the demo app._
 
 ### Customizations
 
@@ -36,7 +41,7 @@ Populate the list with the labels provided (either Strings or android resource i
 Use a custom set of objects extending SimpleListItem and overwrite it's `getString()` and (optionally) `getId()` method.
 * **Layout**
 `layout(int layout)`  
-Customize the item layout (one of the many presets available or a custom layout resource)
+Customize the item layout (one of the many presets available or a custom layout resource). By default, an appropriate layout is chosen automatically based on choice mode (single/multi) and preset.
 
 
 ## Receiving results
