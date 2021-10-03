@@ -9,7 +9,11 @@ Extend this class to create a dialog with a custom ListView.
 
 * **Choice mode**  
 `.choiceMode(int mode)`  
-Sets the mode to one of `NO_CHOICE`, `SINGLE_CHOICE`, `SINGLE_CHOICE_DIRECT` or `MULTI_CHOICE`.
+Defines the behaviour when items are selected by setting the mode to one of 
+  - `NO_CHOICE` - items can not be selected
+  - `SINGLE_CHOICE` - only one item can be selected at a time
+  - `SINGLE_CHOICE_DIRECT` - selecting an item closes the dialog as if the positive button was pressed
+  - `MULTI_CHOICE` - multiple items can be (un-)selected
 * **Choice preset**  
 `.choicePreset(int position)`  
 `.choicePreset(List<Integer> positions)`  
@@ -17,14 +21,14 @@ Sets the mode to one of `NO_CHOICE`, `SINGLE_CHOICE`, `SINGLE_CHOICE_DIRECT` or 
 `.choiceIdPreset(long id)`  
 `.choiceIdPreset(List<Long> ids)`  
 `.choiceIdPreset(long[] ids)`  
-Defines the initially checked item by position(s) or id(s) in `SINGLE_CHOICE` and `MULTI_CHOICE` mode respectively.  
+Defines the initially checked item(s) by position(s) or id(s) in `SINGLE_CHOICE` and `MULTI_CHOICE` mode respectively.  
 * **Control choice count**  
 `.choiceMin(int count)`  
 `.choiceMax(int count)`  
 Defines minimum required and maximum allowed number of checked items in `MULTI_CHOICE`-mode  
 * **Filter**  
 `.filterable(boolean enabled)`
-When enabled, the user can filter the list by searching for a keyword.
+When enabled, a search box appears at the top, so the user can filter the list by searching for a keyword.
 * **Grid layout**  
 `.grid()`  
 Enables the grid-layout  
@@ -34,7 +38,7 @@ Defines the number of columns in the grid
 Defines the with of the columns in the grid  
 * **Show / hide divider**  
 `.divider(boolean show)`  
-Show or hide divider
+Show or hide divider between list items
 
 ### Custom Adapter
 
@@ -42,7 +46,7 @@ Show or hide divider
 protected abstract ListAdapter onCreateAdapter()
 ```
 
-Create and return your custom Adapter here.
+Overwrite this method to create and return your custom Adapter here. See [SimpleListDialog](https://github.com/eltos/SimpleDialogFragments/blob/4f9ee54e2bb4902fa8860e9a266e867fdcadcb4a/simpledialogfragments/src/main/java/eltos/simpledialogfragment/list/SimpleListDialog.java#L150) for an example.
 
 
 ### Handling clicks
