@@ -1,84 +1,59 @@
 # Progress dialog
 
-<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleprogressdialog_indeterminate.png"/>
+<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleprogressdialog.png"/>
 
-*extends [CustomViewDialog](CustomViewDialog), [Full API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleProgressDialog.html), added in [v3.4](https://github.com/eltos/SimpleDialogFragments/releases/tag/v3.4)*
+*extends [CustomViewDialog](CustomViewDialog)*  
+
+|[API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleProgressDialog.html)|[Examples](#examples)|
+|-|-|
+
 
 A dialog showing a progress
 
+## <a name="usage"></a>Usage
 
-## Building dialogs
+For general usage see [SimpleDialog](SimpleDialog#usage).
 
-The progress is indeterminate by default, but can be updated either before the dialog is shown or while it is being shown.
-In addition, an `AsyncTask` can easily be connected to the dialog, such that the progress and state is automatically synced with the task.  
-By default, a *cancel* button is shown, but the dialog can not be dismissed by (accidentally) clicking outside it or via the back button. This button can be removed via `.neut(null)`.  
-The dialog is meant to be dismissed by calling `.dismiss()`, but an auto-dismiss option exists.
+The following build methods are provided for convenience (see examples below for screenshots)
+- `SimpleProgressDialog.build()` - default
+- `SimpleProgressDialog.buildBar()` - horizontal progress bar with percentage indicator
+- `SimpleProgressDialog.buildIndeterminateCircle()` - spinning circle for indeterminate progress
 
-### Example
+By default, a *cancel* button is shown, but the dialog can not be dismissed by (accidentally) clicking outside it or via the back button. This button can be removed via `neut(null)` and cancellation can be enabled via `cancelable(true)`.
 
-<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleprogressdialog.png"/>
+Additional methods are provided to set the progress type (`type`), percentage visibility (`percentage`) etc.
+
+Please refer to the **[API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleProgressDialog.html#method.summary)** for a comprehensive documentation of these methods.
+
+
+
+### Updating progress
+
+The progress is indeterminate by default, but can be updated either before the dialog is shown or while it is being shown using the update methods (`updateProgress`, `updateSecondaryProgress`, `updateMax`, `updateIndeterminate`, `updateFinished`, `updateProgressText`, `updateInfoText`), please refer to the **[API reference](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleProgressDialog.html#method.summary)** for a comprehensive documentation of these methods.
 
 ```java
-SimpleProgressDialog.bar()
-                    .title(R.string.login)
-                    .msg(R.string.creating_user_profile_wait)
-                    .show(this, PROGRESS_DIALOG);
-```
-```java
-// use this to access the dialog after rotation changes
+// Get the dialog by its tag and update the progress
 FragmentManager fm = getSupportFragmentManager();
-SimpleProgressDialog dialog = (SimpleProgressDialog) 
-    fm.findFragmentByTag(PROGRESS_DIALOG);
+SimpleProgressDialog dialog = (SimpleProgressDialog) fm.findFragmentByTag(PROGRESS_DIALOG_TAG);
 
 dialog.updateProgress(13, 100);
-dialog.updateInfoText("Working…");
+dialog.updateProgressText("5 MB"); // for a short text (by default, this shows the progress in percent unless manually set)
+dialog.updateInfoText("Working…"); // for a longer text
 dialog.dismiss();
 ```
 
-More examples can be found in the [testApp](https://github.com/eltos/SimpleDialogFragments/blob/8bcf88c3191b66cf036339afd625d3feeafc2638/testApp/src/main/java/eltos/simpledialogfragments/MainActivity.java#L544-L619)
 
-
-### Available customizations
-
-
-<img width="40%" align="right" src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleprogressdialog_circle.png"/>
-
-* **Type (bar/circle)**  
-`SimpleProgressDialog.bar()`  
-`SimpleProgressDialog.indeterminateCircle()`  
-`.type(Type type)`  
-*Please note that the circle type can only show an indeterminate progress*
-
-* **Percentage indicator "00%" below bar/inside circle**  
-(shown by default for bar type)  
-`.percentage(boolean visible)`
-
-
-See also [CustomViewDialog](CustomViewDialog)
-
-## Updating the progress
-
-These methods can be called either before the dialog is shown or while it is being shown.
-
-**Progress**  
-`.updateProgress(int progress)`  
-`.updateProgress(int progress, int max)`  
-`.updateMax(int max)`  
-`.updateSecondaryProgress(int progress)`  
-`.updateIndeterminate()`  
-`.updateFinished()`  
-
-**Text**  
-`.updateProgressText(String text)` for a short text, e.g. 5% or 8MB (by default, this shows the progress in percent unless manually set)  
-`.updateInfoText(String text)` for a longer text, e.g. "Loading data…" or "5 seconds left"
 
 ## Working with AsyncTask
 
-Derive a task from [`SimpleProgressTask`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleProgressTask.html).
+An `AsyncTask` can easily be connected to the dialog, such that the progress and state is automatically synced with the task.
+
+Create a task extending [`SimpleProgressTask`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleProgressTask.html):
 ```java
 static class MyProgressTask extends SimpleProgressTask<Void, Integer, Void> {
     @Override
     protected Void doInBackground(Void... voids) {
+        // Use these methods to update the progress:
         publishProgress(-1); // Indeterminate
         publishProgress(10); // 10% progress
         publishProgress(100, 500);  // 100/500 = 20% progress
@@ -89,21 +64,125 @@ static class MyProgressTask extends SimpleProgressTask<Void, Integer, Void> {
 }
 ```
 
-and link it to the dialog:
+Then pass the task to the [`task`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleProgressDialog.html#task(eltos.simpledialogfragment.SimpleProgressTask,boolean,boolean)) method:
+
 ```java
-MyTask task = new MyTask();
+MyProgressTask task = new MyProgressTask();
 task.execute();
 
-SimpleProgressDialog.bar()
-        .title("...")
-        .msg("...")
-        .task(task, isCancelable, isAutoDismissed) // optional cancel button and auto-dismiss functionality
-        .show(this);
+boolean cancelable = true;
+boolean autoDismiss = false;
+
+SimpleProgressDialog.buildBar()
+                    .title(R.string.login)
+                    .msg(R.string.creating_user_profile_wait)
+                    .task(task, cancelable, autoDismiss)  // <-- your task
+                    .show(this, PROGRESS_DIALOG);
 ```
 
-If `isCancelable` is set and the cancel button is pressed, the task is canceled with `mayInterruptIfRunning=false`, so make sure to frequently check for `ìsCancelled()` in your tasks `doInBackground` method.  
-If `isAutoDismissed` is set, the dialog will be dismissed once the task is finished and the `onResult` method will be called with `which=SimpleProgressDialog.COMPLETED`.
+If `cancelable` is set and the cancel button is pressed, the task is canceled with `mayInterruptIfRunning=false`, so make sure to frequently check for `ìsCancelled()` in your tasks `doInBackground` method.  
+If `autoDismiss` is set, the dialog will be dismissed once the task is finished and the `onResult` method will be called with `which=SimpleProgressDialog.COMPLETED`.
 
-## Receiving results
 
-See [SimpleDialog](SimpleDialog#receiving-results) and note the special `which=SimpleProgressDialog.COMPLETED` for auto-dismissed AsyncTasks.
+## <a name="receiving-results"></a>Receiving results
+
+For general usage see [SimpleDialog](SimpleDialog#receiving-results).
+
+Note the special value `SimpleProgressDialog.COMPLETED` for the `which` parameter in `onResult` for completed and auto-dismissed AsyncTasks.
+
+
+
+## <a name="examples"></a>Examples
+
+
+<table>
+
+
+<tr><td>
+
+```java
+SimpleProgressDialog.build()
+                .title(R.string.login)
+                .msg(R.string.creating_user_profile_wait)
+                .show(this, PROGRESS_DIALOG);
+```
+
+</td><td>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleprogressdialog.png"/>
+</td></tr>
+
+
+<tr><td>
+
+```java
+static class MyProgressTask extends 
+        SimpleProgressTask<Void, Integer, Void> {
+    @Override
+    protected Void doInBackground(Void... voids) {
+        SystemClock.sleep(500);
+        for (int i = 0; !isCancelled() && i < 100; i+=1) {
+            publishProgress(i+25, 150);
+            SystemClock.sleep(10);
+        }
+        return null;
+    }
+}
+    
+MyProgressTask task = new MyProgressTask();
+task.execute();
+
+SimpleProgressDialog.buildBar()
+        .title(R.string.login)
+        .msg(R.string.creating_user_profile_wait)
+        .task(task, true, false)
+        .show(this, PROGRESS_DIALOG);
+
+```
+
+</td><td>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleprogressdialog_progress.png"/>
+</td></tr>
+
+
+<tr><td>
+
+```java
+static class MyProgressStringTask extends
+        SimpleProgressTask<Void, Pair<Integer, String>, Void> {
+    @Override
+    protected Void doInBackground(Void... voids) {
+        publishProgress(new Pair<>(-1, "Starting…"));
+        SystemClock.sleep(1000);
+        for (int i = 0; !isCancelled() && i < 100; i+=1) {
+            publishProgress(new Pair<>(i, i < 40 ? "Working…"
+                                        : i < 85 ? "Still working…" 
+                                        : "Almost done…"));
+            SystemClock.sleep(10);
+        }
+        publishProgress(new Pair<>(100, "Finished"));
+        return null;
+    }
+}
+    
+MyProgressStringTask task = new MyProgressStringTask();
+task.execute();
+
+SimpleProgressDialog.buildIndeterminateCircle()
+        .title(R.string.login)
+        .msg(R.string.creating_user_profile_wait)
+        .task(task, false, true)
+        .show(this, PROGRESS_DIALOG);
+
+```
+
+</td><td>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleprogressdialog_circle.png"/>
+</td></tr>
+
+
+
+
+</table>
+
+
+

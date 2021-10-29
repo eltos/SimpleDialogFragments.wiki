@@ -2,32 +2,76 @@
 
 The library provides a number of default styles.
 
-| `@style/SimpleDialogTheme` | `@style/SimpleDialogMaterialTheme` |
+| `@style/SimpleDialogTheme` | `@style/SimpleDialogTheme.Material` |
 |-|-|
-| ![](media/style_simpledialogtheme.png) | ![](media/style_simpledialogmaterialtheme.png)
+| ![](screenshots/style_default.png) | ![](screenshots/style_material.png)
 
 ## Applying styles
-### Globally
-You can specify a global theme with the `alertDialogTheme` attribute (all dialogs) or the `simpleDialogTheme` attribute (only simple dialogs) in your apps `styles.xml`. Here is a simple example, have a look at [styles.xml](https://github.com/eltos/SimpleDialogFragments/blob/master/testApp/src/main/res/values/styles.xml) for a more advanced example:
+
+### Globally for all dialogs
+
+You can specify a global theme for dialogs in your apps `styles.xml`.
+- Use the `alertDialogTheme` attribute to apply the theme to all dialogs
+- Or the `simpleDialogTheme` attribute to apply the theme only to SimpleDialogs
+
 ```xml
 <resources>
-<!-- Base application theme. -->
+    <!-- Base application theme. -->
     <style name="AppTheme" parent="Theme.MaterialComponents.DayNight">
-        <!-- use the provided default styles-->
+        <!-- Using a default style -->
         <item name="alertDialogTheme">@style/SimpleDialogTheme</item>
-        <item name="alertDialogTheme">@style/SimpleDialogMaterialTheme</item>
+        <item name="simpleDialogTheme">@style/SimpleDialogTheme.Material</item>
 
-        <!-- specify a custom style-->
-        <item name="simpleDialogTheme">@style/MyDialogTheme</item>
-    </style>
-    <style name="MyDialogTheme" parent="SimpleDialogTheme">
-        <!-- customizations for all dialogs -->
-        <item name="colorPrimary">@color/colorAccent</item>
+        <!-- Using a custom style -->
+        <item name="simpleDialogTheme">@style/MyCustomDialogTheme</item>
     </style>
 </resources>
 ```
 
 ### Per dialog
 
-You can set custom themes on a per-dialog-basis by using the `theme(int resId)` method. See [[SimpleDialog#available-customizations]].
+You can set custom themes on a per-dialog-basis by using the [`theme(@StyleRes int theme)`](https://eltos.github.io/SimpleDialogFragments/javadoc/eltos/simpledialogfragment/SimpleDialog.html#theme(int))  method:
+
+```java
+SimpleDialog.build()
+            // ...
+            .theme(R.style.MyCustomDialogTheme)
+            .show(this);
+```
+
+
+## Custom styles
+
+You can also define custom styles in `styles.xml`, for example:
+
+```xml
+<resources>
+    <style name="MyCustomDialogTheme" parent="SimpleDialogTheme">
+        <item name="android:colorBackground">#282828</item>
+        <item name="colorPrimary">#a000ff</item>
+        <item name="colorSecondary">#d50000</item>
+        <item name="android:textColorPrimary">#33691e</item>
+        <item name="checkboxStyle">@style/MyCheckBoxStyle</item>
+        <item name="textInputStyle">@style/MyTextInputStyle</item>
+    </style>
+    <style name="MyCheckBoxStyle" parent="@style/Widget.AppCompat.CompoundButton.CheckBox">
+        <item name="android:textColor">#64b5f6</item>
+    </style>
+    <style name="MyTextInputStyle" parent="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="endIconMode">none</item>
+    </style>
+
+    <!-- When customizing the theme for a SimpleImageDialog you must either
+         inherit from "ImageDialogTheme" or specify the two attributes as shown below -->
+
+    <style name="MyCustomImageDialogThemeA" parent="ImageDialogTheme">
+        <!-- ... -->
+    </style>
+    <style name="MyCustomImageDialogThemeB" parent="MyCustomDialogTheme">
+        <item name="android:windowMinWidthMinor">@null</item>
+        <item name="android:windowMinWidthMajor">@null</item>
+        <!-- ... -->
+    </style>
+</resources>
+```
 

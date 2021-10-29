@@ -4,85 +4,85 @@ Download the **testApp Demo APK** from the [release page](https://github.com/elt
 <tr><th>
 
 [SimpleDialog](SimpleDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpledialog.png"/>  
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpledialog.png"/>  
 </th><th>
 
 [SimpleCheckDialog](SimpleCheckDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecheckdialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplecheckdialog.png"/>
 </th></tr>
 
 <tr><th>
 
 [SimpleFormDialog.buildPinCodeInput](SimpleFormDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplepindialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplepindialog.png"/>
 </th><th>
 
 [SimpleFormDialog.buildEmailInput](SimpleFormDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleemaildialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleemaildialog.png"/>
 </th></tr>
 
 <tr><th>
 
 [SimpleColorDialog](SimpleColorDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecolordialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplecolordialog.png"/>
 </th><th>
 
 
 [SimpleColorWheelDialog](SimpleColorWheelDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplecolorwheeldialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplecolorwheeldialog.png"/>
 </th></tr>
 
 <tr><th>
 
 [SimpleFormDialog.buildLogin](SimpleFormDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog_login.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleformdialog_login.png"/>
 </th><th>
 
 [SimpleDialog](SimpleDialog) with [custom theme](Styles)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpledialog_themed.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleformdialog_themed.png"/>
 </th></tr>
 
 <tr><th>
 
 
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleinputdialogautocomplete.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleinputdialog_autocomplete.png"/>
 </th><th>
 
 [SimpleListDialog](SimpleListDialog) with text filter
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialogfilter.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplelistdialog_filter.png"/>
 </th></tr>
 
 <tr><th>
 
 [SimpleListDialog](SimpleListDialog) with multi select and text filter
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialog_multi.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplelistdialog_multichoice.png"/>
 </th><th>
 
 [SimpleFormDialog](SimpleFormDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleformdialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleformdialog.png"/>
 </th></tr>
 
 <tr><th>
 
 [SimpleProgressDialog](SimpleProgressDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleprogressdialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleprogressdialog.png"/>
 </th><th>
 
-[SimpleProgressDialog.indeterminateCircle](SimpleProgressDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpleprogressdialog_circle.png"/>
+[SimpleProgressDialog.buildIndeterminateCircle](SimpleProgressDialog)
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleprogressdialog_circle.png"/>
 </th></tr>
 
 <tr><th>
 
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpledatedialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpledatedialog.png"/>
 </th><th>
 
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simpletimedialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpletimedialog.png"/>
 </th></tr>
 
 <tr><th>
 
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/media/simplelistdialog.png"/>
+<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplelistdialog.png"/>
 </th><th>
 
 </th></tr>
