@@ -18,7 +18,7 @@ Integration with GitHub action is also described, but currently not used. Theref
   sonatypeStagingProfileId=XXXX
   ```
 - Update the version numbers in project root `build.gradle`
-- Select and run the *Release new version* run configuration in Android Studio or call it with `.\gradlew release`  
+- Select and run the ***Release new version*** run configuration in Android Studio or call it with `.\gradlew release`  
   It will build and upload the release, update the README, make a git commit and tag the new version
 - Publish the release at https://s01.oss.sonatype.org/#stagingRepositories
-- Push the branch and create a release at https://github.com/eltos/SimpleDialogFragments/releases
+- Push to GitHub and create release notes at https://github.com/eltos/SimpleDialogFragments/releases
