@@ -1,10 +1,14 @@
 ## Provided default styles
 
 The library provides a number of default styles which use the app's primary/secondary color by default and also support dark mode:
+1. `@style/SimpleDialogTheme`
+1. `@style/SimpleDialogTheme.Material`
+1. `@style/SimpleDialogTheme.Material3`
 
-| `@style/SimpleDialogTheme` | `@style/SimpleDialogTheme.Material` | `@style/SimpleDialogTheme.Material3` |
+|1.|2.|3.|
 |-|-|-|
-| ![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_default.png) | ![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_material.png) | ![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_material3.png)
+|![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_default.png)|![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_material.png)|![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_material3.png)|
+
 
 ## Applying styles
 
