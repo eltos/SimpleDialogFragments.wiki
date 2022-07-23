@@ -1,10 +1,11 @@
 ## Provided default styles
 
-The library provides a number of default styles.
+The library provides a number of default styles which use the app's primary/secondary color by default and also support dark mode:
 
-| `@style/SimpleDialogTheme` | `@style/SimpleDialogTheme.Material` |
-|-|-|
-| ![](screenshots/style_default.png) | ![](screenshots/style_material.png)
+| `@style/SimpleDialogTheme` | `@style/SimpleDialogTheme.Material` | `@style/SimpleDialogTheme.Material3` |
+|-|-|-|
+| ![](screenshots/style_default.png) | ![](screenshots/style_material.png) | ![](screenshots/style_material3.png)
+| ![](screenshots/style_default_darkmode.png) | ![](screenshots/style_material_darkmode.png) | ![](screenshots/style_material3_darkmode.png)
 
 ## Applying styles
 
@@ -22,7 +23,7 @@ You can specify a global theme for dialogs in your apps `styles.xml`.
         <item name="alertDialogTheme">@style/SimpleDialogTheme</item>
         <item name="simpleDialogTheme">@style/SimpleDialogTheme.Material</item>
 
-        <!-- Using a custom style -->
+        <!-- Or using a custom style -->
         <item name="simpleDialogTheme">@style/MyCustomDialogTheme</item>
     </style>
 </resources>
