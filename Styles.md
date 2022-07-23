@@ -4,8 +4,8 @@ The library provides a number of default styles which use the app's primary/seco
 
 | `@style/SimpleDialogTheme` | `@style/SimpleDialogTheme.Material` | `@style/SimpleDialogTheme.Material3` |
 |-|-|-|
-| ![](screenshots/style_default.png) | ![](screenshots/style_material.png) | ![](screenshots/style_material3.png)
-| ![](screenshots/style_default_darkmode.png) | ![](screenshots/style_material_darkmode.png) | ![](screenshots/style_material3_darkmode.png)
+| ![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_default.png) | ![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_material.png) | ![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_material3.png)
+| ![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_default_darkmode.png) | ![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_material_darkmode.png) | ![](https://github.com/eltos/SimpleDialogFragments/wiki/screenshots/style_material3_darkmode.png)
 
 ## Applying styles
 
