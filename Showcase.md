@@ -37,7 +37,7 @@ Tip: You can also download and play around with the **testApp Demo APK** from th
 
 ### [▶️ SimplePinDialog](SimplePinDialog)
 
-[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplepindialog_verify.png](SimplePinDialog)
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplepindialog_verify.png)](SimplePinDialog)
 
 
 
