@@ -17,7 +17,7 @@ SimpleEMailDialog
 [SimpleImageDialog](SimpleImageDialog)  
 SimpleInputDialog  
 [SimpleListDialog](SimpleListDialog)  
-SimplePinDialog  
+[SimplePinDialog](SimplePinDialog)  
 [SimpleProgressDialog](SimpleProgressDialog)  
 [SimpleTimeDialog](SimpleTimeDialog)  
 
