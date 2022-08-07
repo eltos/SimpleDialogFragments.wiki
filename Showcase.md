@@ -1,90 +1,66 @@
-Download the **testApp Demo APK** from the [release page](https://github.com/eltos/SimpleDialogFragments/releases) or have a look at the screenshots below
-
-<table>
-<tr><th>
-
-[SimpleDialog](SimpleDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpledialog.png"/>  
-</th><th>
-
-[SimpleCheckDialog](SimpleCheckDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplecheckdialog.png"/>
-</th></tr>
-
-<tr><th>
-
-[SimpleFormDialog.buildPinCodeInput](SimpleFormDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplepindialog.png"/>
-</th><th>
-
-[SimpleFormDialog.buildEmailInput](SimpleFormDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleemaildialog.png"/>
-</th></tr>
-
-<tr><th>
-
-[SimpleColorDialog](SimpleColorDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplecolordialog.png"/>
-</th><th>
+Tip: You can also download and play around with the **testApp Demo APK** from the [release page](https://github.com/eltos/SimpleDialogFragments/releases)
 
 
-[SimpleColorWheelDialog](SimpleColorWheelDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplecolorwheeldialog.png"/>
-</th></tr>
 
-<tr><th>
+## Being informative
 
-[SimpleFormDialog.buildLogin](SimpleFormDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleformdialog_login.png"/>
-</th><th>
+### [▶️ SimpleDialog](SimpleDialog)
 
-[SimpleDialog](SimpleDialog) with [custom theme](Styles)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleformdialog_themed.png"/>
-</th></tr>
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpledialog_helloworld.png)](SimpleDialog)
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpledialog_fancytheme.png)](SimpleDialog)
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpledialog_html.png)](SimpleDialog)
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpledialog_buttons.png)](SimpleDialog)
 
-<tr><th>
+### [▶️ SimpleCheckDialog](SimpleCheckDialog)
+
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplecheckdialog.png)](SimpleCheckDialog)
 
 
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleinputdialog_autocomplete.png"/>
-</th><th>
+## Coloring life
 
-[SimpleListDialog](SimpleListDialog) with text filter
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplelistdialog_filter.png"/>
-</th></tr>
+### [▶️ SimpleColorDialog](SimpleColorDialog)
 
-<tr><th>
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplecolordialog.png)](SimpleColorDialog)
 
-[SimpleListDialog](SimpleListDialog) with multi select and text filter
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplelistdialog_multichoice.png"/>
-</th><th>
+### [▶️ SimpleColorWheelDialog](SimpleColorWheelDialog)
 
-[SimpleFormDialog](SimpleFormDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleformdialog.png"/>
-</th></tr>
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplecolorwheeldialog.png)](SimpleColorWheelDialog)
 
-<tr><th>
 
-[SimpleProgressDialog](SimpleProgressDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleprogressdialog.png"/>
-</th><th>
+## Getting input
 
-[SimpleProgressDialog.buildIndeterminateCircle](SimpleProgressDialog)
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleprogressdialog_circle.png"/>
-</th></tr>
+### [▶️ SimpleFormDialog](SimpleFormDialog)
 
-<tr><th>
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleformdialog.png)](SimpleFormDialog)
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleformdialog_login.png)](SimpleFormDialog)
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleemaildialog.png)](SimpleFormDialog)
 
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpledatedialog.png"/>
-</th><th>
+### [▶️ SimplePinDialog](SimplePinDialog)
 
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpletimedialog.png"/>
-</th></tr>
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplepindialog_verify.png](SimplePinDialog)
 
-<tr><th>
 
-<img src="https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplelistdialog.png"/>
-</th><th>
 
-</th></tr>
-</table>
+## Giving choices
 
+[▶️ SimpleListDialog](SimpleListDialog)
+
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplelistdialog.png)](SimpleListDialog)
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplelistdialog_multichoice.png)](SimpleListDialog)
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simplelistdialog_actions.png)](SimpleListDialog)
+
+
+## Making progress
+
+[▶️ SimpleProgressDialog](SimpleProgressDialog)
+
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleprogressdialog.png)](SimpleProgressDialog)
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleprogressdialog_progress.png)](SimpleProgressDialog)
+
+
+## Showing images
+
+### [▶️ SimpleImageDialog](SimpleImageDialog)
+
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleimagedialog.png)](SimpleImageDialog)
+[![](https://raw.githubusercontent.com/wiki/eltos/SimpleDialogFragments/screenshots/simpleimagedialog_qr.png)](SimpleImageDialog)
