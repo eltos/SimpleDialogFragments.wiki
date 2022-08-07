@@ -6,12 +6,14 @@
 </picture>
 </p>
 
-A collection of easy to use and extendable DialogFragment's for Android. Futures easy result handling and persistence on rotation with a minimum of code.  
+This is the wiki of SimpleDialogFragments - an android library to create dialogs with ease and handle user interaction reliably, using fragments and material design - at a minimum of code.  
 
 
+## Quickstart
 
-Check out the navigation bar for documentation of the various available dialogs.  
-If you are new, start with reading about **[SimpleDialog](SimpleDialog)**.
+1. Read about the basic principle of using [SimpleDialog](SimpleDialog)s
+2. Check out the [showcase](Showcase) to find and adopt some suitable dialog type
+3. In case there's nothing suiting your need, read about creating custom dialogs with [CustomViewDialog](CustomViewDialog) or [CustomListDialog](CustomListDialog)
 
 
 
