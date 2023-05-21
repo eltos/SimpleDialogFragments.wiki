@@ -1,9 +1,9 @@
 ## Provided default styles
 
-The library provides a number of default styles which use the app's primary/secondary color by default and also support dark mode:
-1. `@style/SimpleDialogTheme`
-1. `@style/SimpleDialogTheme.Material`
-1. `@style/SimpleDialogTheme.Material3`
+The library provides a number of default styles which use the app's primary/accent color by default and also support dark mode:
+1. `@style/SimpleDialogTheme.AppCompat` (with app theme `Theme.AppCompat.DayNight`)
+1. `@style/SimpleDialogTheme.MaterialComponents` (with app theme `Theme.MaterialComponents.DayNight`)
+1. `@style/SimpleDialogTheme.Material3` (with app theme `Theme.Material3.DayNight`)
 
 |1.|2.|3.|
 |-|-|-|
@@ -21,10 +21,10 @@ You can specify a global theme for dialogs in your apps `styles.xml`.
 ```xml
 <resources>
     <!-- Base application theme. -->
-    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight">
+    <style name="AppTheme" parent="Theme.Material3.DayNight">
         <!-- Using a default style -->
-        <item name="alertDialogTheme">@style/SimpleDialogTheme</item>
-        <item name="simpleDialogTheme">@style/SimpleDialogTheme.Material</item>
+        <item name="alertDialogTheme">@style/SimpleDialogTheme.Material3</item>
+        <item name="simpleDialogTheme">@style/SimpleDialogTheme.Material3</item>
 
         <!-- Or using a custom style -->
         <item name="simpleDialogTheme">@style/MyCustomDialogTheme</item>
@@ -46,36 +46,5 @@ SimpleDialog.build()
 
 ## Custom styles
 
-You can also define custom styles in `styles.xml`, for example:
-
-```xml
-<resources>
-    <style name="MyCustomDialogTheme" parent="SimpleDialogTheme">
-        <item name="android:colorBackground">#282828</item>
-        <item name="colorPrimary">#a000ff</item>
-        <item name="colorSecondary">#d50000</item>
-        <item name="android:textColorPrimary">#33691e</item>
-        <item name="checkboxStyle">@style/MyCheckBoxStyle</item>
-        <item name="textInputStyle">@style/MyTextInputStyle</item>
-    </style>
-    <style name="MyCheckBoxStyle" parent="@style/Widget.AppCompat.CompoundButton.CheckBox">
-        <item name="android:textColor">#64b5f6</item>
-    </style>
-    <style name="MyTextInputStyle" parent="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
-        <item name="endIconMode">none</item>
-    </style>
-
-    <!-- When customizing the theme for a SimpleImageDialog you must either
-         inherit from "ImageDialogTheme" or specify the two attributes as shown below -->
-
-    <style name="MyCustomImageDialogThemeA" parent="ImageDialogTheme">
-        <!-- ... -->
-    </style>
-    <style name="MyCustomImageDialogThemeB" parent="MyCustomDialogTheme">
-        <item name="android:windowMinWidthMinor">@null</item>
-        <item name="android:windowMinWidthMajor">@null</item>
-        <!-- ... -->
-    </style>
-</resources>
-```
+You can also define custom styles in `styles.xml`, see the [test app's `styles.xml`](https://github.com/eltos/SimpleDialogFragments/blob/main/testApp/src/main/res/values/styles.xml) for an example.
 
