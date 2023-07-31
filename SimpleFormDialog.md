@@ -10,6 +10,8 @@
 
 A Dialog that can be used to create simple or complex forms with a variety of input fields.
 
+We suggest using [fullscreen dialogs](Fullscreen-dialogs) for this dialog type.
+
 
 ## <a name="usage"></a>Usage
 
