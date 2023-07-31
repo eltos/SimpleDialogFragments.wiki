@@ -13,7 +13,7 @@ This is the wiki of SimpleDialogFragments - an android library to create dialogs
 
 1. Read about the basic principle of using [SimpleDialog](SimpleDialog)s
 2. Check out the [showcase](Showcase) to find and adopt some suitable dialog type
-4. Read about [styling dialogs](Styles)
+4. Read about [styling dialogs](Styles) and [fullscreen dialogs](Fullscreen-dialogs)
 3. In case there's nothing suiting your need, read about creating custom dialogs with [CustomViewDialog](CustomViewDialog) or [CustomListDialog](CustomListDialog)
 
 
