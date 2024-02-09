@@ -1,5 +1,5 @@
 ## Build
-- The project uses JAVA with **JDK version 11**
+- The project uses JAVA with **JDK version 17** (see `.github/workflows/build.yml` and `.jitpack.yml`)
 
 ## Publish a new release
 The publishing process is largely automated via the [`publish.gradle`](https://github.com/eltos/SimpleDialogFragments/blob/main/publish.gradle) and [`simpledialogfragments/publish.gradle`](https://github.com/eltos/SimpleDialogFragments/blob/main/simpledialogfragments/publish.gradle) files, thanks to the excellent tutorial [Publishing Android libraries to MavenCentral in 2021](https://getstream.io/blog/publishing-libraries-to-mavencentral-2021).
