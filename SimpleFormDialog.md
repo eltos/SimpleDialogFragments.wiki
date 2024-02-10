@@ -52,6 +52,7 @@ SimpleFormDialog.build()
                              .suggest(R.array.countries_locale).forceSuggestion(),
                         Check.box(null).label(R.string.terms_accept).required()
                 )
+                .fullscreen()
                 .show(this, REGISTRATION_DIALOG);
 ```
 
