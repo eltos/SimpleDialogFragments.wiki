@@ -27,5 +27,5 @@ The publishing process is largely automated via the [`publish.gradle`](https://g
 - Select and run the [***Release new version***](https://github.com/eltos/SimpleDialogFragments/blob/main/.idea/runConfigurations/Release_new_version.xml) run configuration in Android Studio or call it with `.\gradlew release`  
   It will build and upload the release, update the README, make a git commit and tag the new version  
   ![run](https://user-images.githubusercontent.com/19860638/169651499-c8c56811-ff08-4d44-862f-831583eea161.png)
-- Publish the release at https://s01.oss.sonatype.org/#stagingRepositories
+- Publish the release at https://central.sonatype.com/publishing
 - Push to GitHub and create release notes at https://github.com/eltos/SimpleDialogFragments/releases
